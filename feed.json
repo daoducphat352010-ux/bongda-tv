@@ -1,81 +1,27 @@
 {
-  "app_title": "Cập nhật lúc 04:57 05/12/2026",
-  "updated_at": "04:57 05/12/2026",
+  "app_title": "Cập nhật lúc 10:23 05/12/2026",
+  "updated_at": "10:23 05/12/2026",
   "matches": [
     {
       "id": "m_1",
-      "league": "Spanish La Liga",
-      "status": "LIVE",
-      "kickoff": "03:00",
-      "home_name": "Deportivo Alaves",
-      "home_logo": "https://img.cltvap.cc/football/team/4014cd779b8949c5ab21908ea3dcda31.png",
-      "away_name": "Rcd Espanyol De",
-      "away_logo": "https://img.cltvap.cc/football/team/4cafa9091c17436c940653e5d9982aed.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Péo",
-          "url": "https://live2.zktsva.app/live/303098.m3u8",
-          "referer": "https://gavang33.ag/truc-tiep/deportivo-alaves-vs-rcd-espanyol-de-barcelona-luc-0300-ngay-05-12-2026-pxwrxlhyovx5ryk?anchorId=6a78aab67e077ab7a1f9af59"
-        }
-      ]
-    },
-    {
-      "id": "m_2",
-      "league": "English Football League Championship",
-      "status": "LIVE",
-      "kickoff": "03:00",
-      "home_name": "Sheffield United",
-      "home_logo": "https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png",
-      "away_name": "West Ham",
-      "away_logo": "https://img.cltvap.cc/football/team/d71ebda5c7fbca9093a1c2978c46f619.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Kiêu",
-          "url": "https://live2.zktsva.app/live/741294.m3u8",
-          "referer": "https://gavang33.ag/truc-tiep/sheffield-united-vs-west-ham-united-luc-0300-ngay-05-12-2026-4wyrn4h6nddvq86?anchorId=6a955bd5c8262fd0d7ecee7a"
-        }
-      ]
-    },
-    {
-      "id": "m_3",
-      "league": "Paraguayan Primera Division",
-      "status": "SẮP ĐÁ",
-      "kickoff": "06:00",
-      "home_name": "Club Guaraní",
-      "home_logo": "https://img.cltvap.cc/football/team/1a72de006966355cce5d44b54fa8079b.png",
-      "away_name": "Club Sportivo Trinidense",
-      "away_logo": "https://img.cltvap.cc/football/team/5af80f0ac47bcfb345b13da6b49d7bae.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tốc",
-          "url": "https://gavang33.ag/truc-tiep/club-guarani-vs-club-sportivo-trinidense-luc-0600-ngay-05-12-2026-3glrw7hndk05qdy?anchorId=69fcb2b17f55d5be198f16aa",
-          "referer": "https://gavang33.ag/truc-tiep/club-guarani-vs-club-sportivo-trinidense-luc-0600-ngay-05-12-2026-3glrw7hndk05qdy?anchorId=69fcb2b17f55d5be198f16aa"
-        }
-      ]
-    },
-    {
-      "id": "m_4",
       "league": "Peruvian Liga 1",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "08:30",
       "home_name": "Universitario De Deportes",
       "home_logo": "https://img.cltvap.cc/football/team/415e4ed317b0b0a4aea7c8ddc5cdd658.png",
-      "away_name": "Sport Huancayo",
+      "away_name": "Sport",
       "away_logo": "https://img.cltvap.cc/football/team/5467a13f0c1c7b3a862587f64ba0a6ed.png",
       "score": "vs",
       "streams": [
         {
           "label": "BLV Gà Siêu Son",
-          "url": "https://gavang33.ag/truc-tiep/universitario-de-deportes-vs-sport-huancayo-luc-0830-ngay-05-12-2026-8yomo4hy7neyq0j?anchorId=69fc581d696b57b6f1dae269",
+          "url": "https://live2.zktsva.app/live/306290.m3u8",
           "referer": "https://gavang33.ag/truc-tiep/universitario-de-deportes-vs-sport-huancayo-luc-0830-ngay-05-12-2026-8yomo4hy7neyq0j?anchorId=69fc581d696b57b6f1dae269"
         }
       ]
     },
     {
-      "id": "m_5",
+      "id": "m_2",
       "league": "Japanese J1 League",
       "status": "SẮP ĐÁ",
       "kickoff": "12:00",
@@ -93,7 +39,7 @@
       ]
     },
     {
-      "id": "m_6",
+      "id": "m_3",
       "league": "Japanese J1 League",
       "status": "SẮP ĐÁ",
       "kickoff": "12:00",
@@ -111,7 +57,7 @@
       ]
     },
     {
-      "id": "m_7",
+      "id": "m_4",
       "league": "Korean K League 1",
       "status": "SẮP ĐÁ",
       "kickoff": "12:00",
@@ -129,7 +75,7 @@
       ]
     },
     {
-      "id": "m_8",
+      "id": "m_5",
       "league": "Japanese J1 League",
       "status": "SẮP ĐÁ",
       "kickoff": "13:00",
@@ -147,7 +93,7 @@
       ]
     },
     {
-      "id": "m_9",
+      "id": "m_6",
       "league": "Japanese J1 League",
       "status": "SẮP ĐÁ",
       "kickoff": "13:00",
@@ -165,7 +111,7 @@
       ]
     },
     {
-      "id": "m_10",
+      "id": "m_7",
       "league": "Indonesian Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:30",
@@ -183,7 +129,7 @@
       ]
     },
     {
-      "id": "m_11",
+      "id": "m_8",
       "league": "Australia A-League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:40",
@@ -201,7 +147,7 @@
       ]
     },
     {
-      "id": "m_12",
+      "id": "m_9",
       "league": "Russian Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "17:00",
@@ -219,7 +165,7 @@
       ]
     },
     {
-      "id": "m_13",
+      "id": "m_10",
       "league": "Vietnam National Champion League",
       "status": "SẮP ĐÁ",
       "kickoff": "17:00",
@@ -237,7 +183,7 @@
       ]
     },
     {
-      "id": "m_14",
+      "id": "m_11",
       "league": "Vietnam National Champion League",
       "status": "SẮP ĐÁ",
       "kickoff": "18:00",
@@ -255,7 +201,7 @@
       ]
     },
     {
-      "id": "m_15",
+      "id": "m_12",
       "league": "German Bundesliga 2",
       "status": "SẮP ĐÁ",
       "kickoff": "19:00",
@@ -273,7 +219,7 @@
       ]
     },
     {
-      "id": "m_16",
+      "id": "m_13",
       "league": "German Bundesliga 2",
       "status": "SẮP ĐÁ",
       "kickoff": "19:00",
@@ -291,7 +237,7 @@
       ]
     },
     {
-      "id": "m_17",
+      "id": "m_14",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "19:30",
@@ -314,7 +260,7 @@
       ]
     },
     {
-      "id": "m_18",
+      "id": "m_15",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "19:30",
@@ -332,7 +278,7 @@
       ]
     },
     {
-      "id": "m_19",
+      "id": "m_16",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "19:30",
@@ -350,7 +296,7 @@
       ]
     },
     {
-      "id": "m_20",
+      "id": "m_17",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -368,7 +314,7 @@
       ]
     },
     {
-      "id": "m_21",
+      "id": "m_18",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -386,7 +332,7 @@
       ]
     },
     {
-      "id": "m_22",
+      "id": "m_19",
       "league": "Bundesliga",
       "status": "SẮP ĐÁ",
       "kickoff": "21:30",
@@ -404,7 +350,7 @@
       ]
     },
     {
-      "id": "m_23",
+      "id": "m_20",
       "league": "Bundesliga",
       "status": "SẮP ĐÁ",
       "kickoff": "21:30",
@@ -422,7 +368,7 @@
       ]
     },
     {
-      "id": "m_24",
+      "id": "m_21",
       "league": "Bundesliga",
       "status": "SẮP ĐÁ",
       "kickoff": "21:30",
@@ -440,7 +386,7 @@
       ]
     },
     {
-      "id": "m_25",
+      "id": "m_22",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -458,7 +404,7 @@
       ]
     },
     {
-      "id": "m_26",
+      "id": "m_23",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -476,7 +422,7 @@
       ]
     },
     {
-      "id": "m_27",
+      "id": "m_24",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -494,7 +440,7 @@
       ]
     },
     {
-      "id": "m_28",
+      "id": "m_25",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -517,7 +463,7 @@
       ]
     },
     {
-      "id": "m_29",
+      "id": "m_26",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -535,7 +481,7 @@
       ]
     },
     {
-      "id": "m_30",
+      "id": "m_27",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "22:15",
@@ -553,7 +499,7 @@
       ]
     },
     {
-      "id": "m_31",
+      "id": "m_28",
       "league": "French Ligue 1",
       "status": "SẮP ĐÁ",
       "kickoff": "23:15",
