@@ -1,693 +1,9 @@
 {
-  "app_title": "Cập nhật lúc 13:38 09/12/2026",
-  "updated_at": "13:38 09/12/2026",
+  "app_title": "Cập nhật lúc 05:04 10/12/2026",
+  "updated_at": "05:04 10/12/2026",
   "matches": [
     {
       "id": "m_1",
-      "league": "Indonesian Super League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "15:30",
-      "home_name": "Arema FC",
-      "home_logo": "https://img.cltvap.cc/football/team/55cba4a142146e2cdc317d21eb4daf76.png",
-      "away_name": "Java United F.C.",
-      "away_logo": "https://img.cltvap.cc/football/team/ea7dbf964cabadda453a005b21ba87b5.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Nhí",
-          "url": "https://gavang33.ag/truc-tiep/arema-fc-vs-java-united-fc-luc-1530-ngay-09-12-2026-y39mp1h62gyomoj?anchorId=6aa14ecd419a47d5e57cb691",
-          "referer": "https://gavang33.ag/truc-tiep/arema-fc-vs-java-united-fc-luc-1530-ngay-09-12-2026-y39mp1h62gyomoj?anchorId=6aa14ecd419a47d5e57cb691"
-        }
-      ]
-    },
-    {
-      "id": "m_2",
-      "league": "Indonesian Super League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "15:30",
-      "home_name": "PSIM Yogyakarta",
-      "home_logo": "https://img.cltvap.cc/football/team/1a64731cd883e9d734e29a83301ea849.png",
-      "away_name": "PSS Sleman",
-      "away_logo": "https://img.cltvap.cc/football/team/20bf90d9a55ef5dc4a503754db3f8b49.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tồ",
-          "url": "https://gavang33.ag/truc-tiep/psim-yogyakarta-vs-pss-sleman-luc-1530-ngay-09-12-2026-dn1m1ghlwy3zmoe?anchorId=6aa14fd12a33b8ed65eea01c",
-          "referer": "https://gavang33.ag/truc-tiep/psim-yogyakarta-vs-pss-sleman-luc-1530-ngay-09-12-2026-dn1m1ghlwy3zmoe?anchorId=6aa14fd12a33b8ed65eea01c"
-        }
-      ]
-    },
-    {
-      "id": "m_3",
-      "league": "Japanese Emperor's Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "16:00",
-      "home_name": "Gamba Osaka",
-      "home_logo": "https://img.cltvap.cc/football/team/91008a96b5de8c75376d17057f89890e.png",
-      "away_name": "Urawa Red Diamonds",
-      "away_logo": "https://img.cltvap.cc/football/team/ca15e36551392e8c99b53b5b2f8531d3.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Kiêu",
-          "url": "https://gavang33.ag/truc-tiep/gamba-osaka-vs-urawa-red-diamonds-luc-1600-ngay-09-12-2026-dn1m1gh94vlxmoe?anchorId=6a955bd5c8262fd0d7ecee7a",
-          "referer": "https://gavang33.ag/truc-tiep/gamba-osaka-vs-urawa-red-diamonds-luc-1600-ngay-09-12-2026-dn1m1gh94vlxmoe?anchorId=6a955bd5c8262fd0d7ecee7a"
-        }
-      ]
-    },
-    {
-      "id": "m_4",
-      "league": "Japanese Emperor's Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "17:00",
-      "home_name": "Kashiwa Reysol",
-      "home_logo": "https://img.cltvap.cc/football/team/d272859d78eb8ca7a14753f4293fbf45.png",
-      "away_name": "Okayama",
-      "away_logo": "https://img.cltvap.cc/football/team/fb5c6121bf5b351f60ebf8ffd5b9d887.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Ô Long",
-          "url": "https://gavang33.ag/truc-tiep/kashiwa-reysol-vs-okayama-luc-1700-ngay-09-12-2026-318q66h8ozx8qo9?anchorId=6a31da2f9a2eb0e4aaedf62e",
-          "referer": "https://gavang33.ag/truc-tiep/kashiwa-reysol-vs-okayama-luc-1700-ngay-09-12-2026-318q66h8ozx8qo9?anchorId=6a31da2f9a2eb0e4aaedf62e"
-        }
-      ]
-    },
-    {
-      "id": "m_5",
-      "league": "Japanese Emperor's Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "17:00",
-      "home_name": "Kyoto Sanga",
-      "home_logo": "https://img.cltvap.cc/football/team/7d6fa50ea67cde7d66612a8189897ba5.png",
-      "away_name": "Sanfrecce Hiroshima",
-      "away_logo": "https://img.cltvap.cc/football/team/c81d5ff7a33a4f6a9312a8703f619352.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Bệu",
-          "url": "https://gavang33.ag/truc-tiep/kyoto-sanga-vs-sanfrecce-hiroshima-luc-1700-ngay-09-12-2026-l5ergphko04jr8k?anchorId=69fc585e696b57b6f1dae26b",
-          "referer": "https://gavang33.ag/truc-tiep/kyoto-sanga-vs-sanfrecce-hiroshima-luc-1700-ngay-09-12-2026-l5ergphko04jr8k?anchorId=69fc585e696b57b6f1dae26b"
-        }
-      ]
-    },
-    {
-      "id": "m_6",
-      "league": "Thai League Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "18:00",
-      "home_name": "Mahasarakham SBT FC",
-      "home_logo": "https://img.cltvap.cc/football/team/b74f26f7b473f4ec8b310c2a1dc53d31.png",
-      "away_name": "Singha Chiangrai United",
-      "away_logo": "https://img.cltvap.cc/football/team/72e738f86c289330982cfdf225169768.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Son",
-          "url": "https://gavang33.ag/truc-tiep/mahasarakham-sbt-fc-vs-singha-chiangrai-united-luc-1800-ngay-09-12-2026-3glrw7h411w3qdy?anchorId=69fc581d696b57b6f1dae269",
-          "referer": "https://gavang33.ag/truc-tiep/mahasarakham-sbt-fc-vs-singha-chiangrai-united-luc-1800-ngay-09-12-2026-3glrw7h411w3qdy?anchorId=69fc581d696b57b6f1dae269"
-        }
-      ]
-    },
-    {
-      "id": "m_7",
-      "league": "Thai League Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "18:00",
-      "home_name": "Songkhla FC",
-      "home_logo": "https://img.cltvap.cc/football/team/e468328a4c4e6599b345baba80b8c6d6.png",
-      "away_name": "Pattani",
-      "away_logo": "https://img.cltvap.cc/football/team/c17bc22e026047ba98faea388090d549.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tốc",
-          "url": "https://gavang33.ag/truc-tiep/songkhla-fc-vs-pattani-luc-1800-ngay-09-12-2026-vjxm8ghkgg4lr6o?anchorId=69fcb2b17f55d5be198f16aa",
-          "referer": "https://gavang33.ag/truc-tiep/songkhla-fc-vs-pattani-luc-1800-ngay-09-12-2026-vjxm8ghkgg4lr6o?anchorId=69fcb2b17f55d5be198f16aa"
-        }
-      ]
-    },
-    {
-      "id": "m_8",
-      "league": "Asean Club Championship Shopee Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "18:30",
-      "home_name": "Tampines Rovers FC",
-      "home_logo": "https://img.cltvap.cc/football/team/23dc72567ad2999491dfe56b50f7df62.png",
-      "away_name": "Cong An Ho Chi Minh City",
-      "away_logo": "https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Gáy",
-          "url": "https://gavang33.ag/truc-tiep/tampines-rovers-fc-vs-cong-an-ho-chi-minh-city-luc-1830-ngay-09-12-2026-dj2ryohl8l94q1z?anchorId=6a68b4c60f5c6246168b1fa1",
-          "referer": "https://gavang33.ag/truc-tiep/tampines-rovers-fc-vs-cong-an-ho-chi-minh-city-luc-1830-ngay-09-12-2026-dj2ryohl8l94q1z?anchorId=6a68b4c60f5c6246168b1fa1"
-        }
-      ]
-    },
-    {
-      "id": "m_9",
-      "league": "Thai League Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "18:30",
-      "home_name": "Nakhon Pathom FC",
-      "home_logo": "https://img.cltvap.cc/football/team/fe12e86ba67a43baed4f8aee53903743.png",
-      "away_name": "Ayutthaya United",
-      "away_logo": "https://img.cltvap.cc/football/team/ce40238fcc9edbc84f02db7c6f6b4dc6.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Mõm",
-          "url": "https://gavang33.ag/truc-tiep/nakhon-pathom-fc-vs-ayutthaya-united-luc-1830-ngay-09-12-2026-y0or5jh944l9qwz?anchorId=6ac6623d35fd50989491e855",
-          "referer": "https://gavang33.ag/truc-tiep/nakhon-pathom-fc-vs-ayutthaya-united-luc-1830-ngay-09-12-2026-y0or5jh944l9qwz?anchorId=6ac6623d35fd50989491e855"
-        }
-      ]
-    },
-    {
-      "id": "m_10",
-      "league": "Thai League Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "18:30",
-      "home_name": "Nongbua Pitchaya FC",
-      "home_logo": "https://img.cltvap.cc/football/team/9d077ef19824852efe128dd9ddeae68a.png",
-      "away_name": "Uthai Thani Forest",
-      "away_logo": "https://img.cltvap.cc/football/team/0bebca8b04365cbdf36703122a59189c.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Kiêu",
-          "url": "https://gavang33.ag/truc-tiep/nongbua-pitchaya-fc-vs-uthai-thani-forest-luc-1830-ngay-09-12-2026-n54qllh4ee23qvy?anchorId=6a955bd5c8262fd0d7ecee7a",
-          "referer": "https://gavang33.ag/truc-tiep/nongbua-pitchaya-fc-vs-uthai-thani-forest-luc-1830-ngay-09-12-2026-n54qllh4ee23qvy?anchorId=6a955bd5c8262fd0d7ecee7a"
-        }
-      ]
-    },
-    {
-      "id": "m_11",
-      "league": "Asean Club Championship Shopee Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "18:30",
-      "home_name": "Kuching City FC",
-      "home_logo": "https://img.cltvap.cc/football/team/81f5727743f8759ae7a99b8d7f2557e3.png",
-      "away_name": "Borneo FC Samarinda",
-      "away_logo": "https://img.cltvap.cc/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Nhí",
-          "url": "https://gavang33.ag/truc-tiep/kuching-city-fc-vs-borneo-fc-samarinda-luc-1830-ngay-09-12-2026-ednm9whwl1jgryo?anchorId=6aa14ecd419a47d5e57cb691",
-          "referer": "https://gavang33.ag/truc-tiep/kuching-city-fc-vs-borneo-fc-samarinda-luc-1830-ngay-09-12-2026-ednm9whwl1jgryo?anchorId=6aa14ecd419a47d5e57cb691"
-        }
-      ]
-    },
-    {
-      "id": "m_12",
-      "league": "Indonesian Super League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "19:00",
-      "home_name": "Bhayangkara Presisi Indonesia FC",
-      "home_logo": "https://img.cltvap.cc/football/team/837cf9a178940067578b7343018e003a.png",
-      "away_name": "Garudayaksa FC",
-      "away_logo": "https://img.cltvap.cc/football/team/015df51660b2918c97305936453e454c.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tồ",
-          "url": "https://gavang33.ag/truc-tiep/bhayangkara-presisi-indonesia-fc-vs-garudayaksa-fc-luc-1900-ngay-09-12-2026-k82rekhg7pojrep?anchorId=6aa14fd12a33b8ed65eea01c",
-          "referer": "https://gavang33.ag/truc-tiep/bhayangkara-presisi-indonesia-fc-vs-garudayaksa-fc-luc-1900-ngay-09-12-2026-k82rekhg7pojrep?anchorId=6aa14fd12a33b8ed65eea01c"
-        }
-      ]
-    },
-    {
-      "id": "m_13",
-      "league": "Asean Club Championship Shopee Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "19:00",
-      "home_name": "Ratchaburi FC",
-      "home_logo": "https://img.cltvap.cc/football/team/ca2b8d70931647840c78209be51763a3.png",
-      "away_name": "Manila Digger FC",
-      "away_logo": "https://img.cltvap.cc/football/team/0491de17ce3a6a750115e2453356f0ae.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Quỷ",
-          "url": "https://gavang33.ag/truc-tiep/ratchaburi-fc-vs-manila-digger-fc-luc-1900-ngay-09-12-2026-x7lm7phxgkz6m2w?anchorId=6a9fea8c419a47d5e57cb68d",
-          "referer": "https://gavang33.ag/truc-tiep/ratchaburi-fc-vs-manila-digger-fc-luc-1900-ngay-09-12-2026-x7lm7phxgkz6m2w?anchorId=6a9fea8c419a47d5e57cb68d"
-        }
-      ]
-    },
-    {
-      "id": "m_14",
-      "league": "Thai League Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "19:00",
-      "home_name": "Khonkaen United",
-      "home_logo": "https://img.cltvap.cc/football/team/6cc89f047baae7e8a28b6956014475ae.png",
-      "away_name": "Sisaket United",
-      "away_logo": "https://img.cltvap.cc/football/team/49fd8e61435ffb68f10b8e9353f948fc.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Bệu",
-          "url": "https://gavang33.ag/truc-tiep/khonkaen-united-vs-sisaket-united-luc-1900-ngay-09-12-2026-23xmvkhyoo3lqg8?anchorId=69fc585e696b57b6f1dae26b",
-          "referer": "https://gavang33.ag/truc-tiep/khonkaen-united-vs-sisaket-united-luc-1900-ngay-09-12-2026-23xmvkhyoo3lqg8?anchorId=69fc585e696b57b6f1dae26b"
-        }
-      ]
-    },
-    {
-      "id": "m_15",
-      "league": "UEFA Youth League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "20:00",
-      "home_name": "Arsenal U19",
-      "home_logo": "https://img.cltvap.cc/football/team/361260e39f38a6fdd23d64eec1530ba1.png",
-      "away_name": "Real Madrid U19",
-      "away_logo": "https://img.cltvap.cc/football/team/5e754f0f66a62ae8806a63677b45caa4.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tốc",
-          "url": "https://gavang33.ag/truc-tiep/arsenal-u19-vs-real-madrid-u19-luc-2000-ngay-09-12-2026-y39mp1h676d3moj?anchorId=69fcb2b17f55d5be198f16aa",
-          "referer": "https://gavang33.ag/truc-tiep/arsenal-u19-vs-real-madrid-u19-luc-2000-ngay-09-12-2026-y39mp1h676d3moj?anchorId=69fcb2b17f55d5be198f16aa"
-        }
-      ]
-    },
-    {
-      "id": "m_16",
-      "league": "Indian League Division 1",
-      "status": "SẮP ĐÁ",
-      "kickoff": "20:00",
-      "home_name": "Mohammedan SC",
-      "home_logo": "https://img.cltvap.cc/football/team/07668fe49f8fec6832919e14449eb340.png",
-      "away_name": "Samaleshwari SC",
-      "away_logo": "https://img.cltvap.cc/football/team/e1c7250ad281214eedbb361ba9e35021.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Péo",
-          "url": "https://gavang33.ag/truc-tiep/mohammedan-sc-vs-samaleshwari-sc-luc-2000-ngay-09-12-2026-2y8m4zhv3jw8ql0?anchorId=6a78aab67e077ab7a1f9af59",
-          "referer": "https://gavang33.ag/truc-tiep/mohammedan-sc-vs-samaleshwari-sc-luc-2000-ngay-09-12-2026-2y8m4zhv3jw8ql0?anchorId=6a78aab67e077ab7a1f9af59"
-        }
-      ]
-    },
-    {
-      "id": "m_17",
-      "league": "AFC Champions League Two",
-      "status": "SẮP ĐÁ",
-      "kickoff": "20:45",
-      "home_name": "Gol Gohar FC",
-      "home_logo": "https://img.cltvap.cc/football/team/69625f17e031ad1fcb33823338b74d95.png",
-      "away_name": "Al-Muharraq",
-      "away_logo": "https://img.cltvap.cc/football/team/4e9422ab24a8dff2521be20e1c129f20.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Ngố",
-          "url": "https://gavang33.ag/truc-tiep/gol-gohar-fc-vs-al-muharraq-luc-2045-ngay-09-12-2026-318q66hx9705qo9?anchorId=6aa136bffcdef77bf7fcc812",
-          "referer": "https://gavang33.ag/truc-tiep/gol-gohar-fc-vs-al-muharraq-luc-2045-ngay-09-12-2026-318q66hx9705qo9?anchorId=6aa136bffcdef77bf7fcc812"
-        }
-      ]
-    },
-    {
-      "id": "m_18",
-      "league": "AFC Champions League Two",
-      "status": "SẮP ĐÁ",
-      "kickoff": "20:45",
-      "home_name": "Arkadag FK",
-      "home_logo": "https://img.cltvap.cc/football/team/aad022bfac5c480bed8d0dc2a710281e.png",
-      "away_name": "Al-Jazira(UAE)",
-      "away_logo": "https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Son",
-          "url": "https://gavang33.ag/truc-tiep/arkadag-fk-vs-al-jazirauae-luc-2045-ngay-09-12-2026-l7oqdehgve46r51?anchorId=69fc581d696b57b6f1dae269",
-          "referer": "https://gavang33.ag/truc-tiep/arkadag-fk-vs-al-jazirauae-luc-2045-ngay-09-12-2026-l7oqdehgve46r51?anchorId=69fc581d696b57b6f1dae269"
-        }
-      ]
-    },
-    {
-      "id": "m_19",
-      "league": "Polish Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "21:00",
-      "home_name": "Gornik Zabrze",
-      "home_logo": "https://img.cltvap.cc/football/team/0f66aafde07d8ce9a2ad882abfbe4aac.png",
-      "away_name": "Avia Swidnik",
-      "away_logo": "https://img.cltvap.cc/football/team/c863a4b1a4f380bee4964d5e3ff2f171.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Mõm",
-          "url": "https://gavang33.ag/truc-tiep/gornik-zabrze-vs-avia-swidnik-luc-2100-ngay-09-12-2026-965mkyh87klzr1g?anchorId=6ac6623d35fd50989491e855",
-          "referer": "https://gavang33.ag/truc-tiep/gornik-zabrze-vs-avia-swidnik-luc-2100-ngay-09-12-2026-965mkyh87klzr1g?anchorId=6ac6623d35fd50989491e855"
-        }
-      ]
-    },
-    {
-      "id": "m_20",
-      "league": "Indian Super League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "21:00",
-      "home_name": "Mohun Bagan Super Giant",
-      "home_logo": "https://img.cltvap.cc/football/team/94f4b5c04d9b9d9e41c9d0cdabbb9e21.png",
-      "away_name": "Bengaluru FC",
-      "away_logo": "https://img.cltvap.cc/football/team/fb65f54d32791e1207403258907bfea3.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Ô Long",
-          "url": "https://gavang33.ag/truc-tiep/mohun-bagan-super-giant-vs-bengaluru-fc-luc-2100-ngay-09-12-2026-l5ergphk0xvpr8k?anchorId=6a31da2f9a2eb0e4aaedf62e",
-          "referer": "https://gavang33.ag/truc-tiep/mohun-bagan-super-giant-vs-bengaluru-fc-luc-2100-ngay-09-12-2026-l5ergphk0xvpr8k?anchorId=6a31da2f9a2eb0e4aaedf62e"
-        }
-      ]
-    },
-    {
-      "id": "m_21",
-      "league": "GCC Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "21:15",
-      "home_name": "Al-Riffa",
-      "home_logo": "https://img.cltvap.cc/football/team/bd2f7046b89c07c685e79343f976ec9e.jpg",
-      "away_name": "Al-Nasr Dubai",
-      "away_logo": "https://img.cltvap.cc/football/team/5e5f56f16382d66ff8bcdb20bd309169.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Kiêu",
-          "url": "https://gavang33.ag/truc-tiep/al-riffa-vs-al-nasr-dubai-luc-2115-ngay-09-12-2026-zp5rzgh3yl0gq82?anchorId=6a955bd5c8262fd0d7ecee7a",
-          "referer": "https://gavang33.ag/truc-tiep/al-riffa-vs-al-nasr-dubai-luc-2115-ngay-09-12-2026-zp5rzgh3yl0gq82?anchorId=6a955bd5c8262fd0d7ecee7a"
-        }
-      ]
-    },
-    {
-      "id": "m_22",
-      "league": "UEFA Youth League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:00",
-      "home_name": "Liverpool U19",
-      "home_logo": "https://img.cltvap.cc/football/team/3e944ec9bfba71dbb16dea25da6ca94a.png",
-      "away_name": "FC Porto U19",
-      "away_logo": "https://img.cltvap.cc/football/team/b572dd2ea0433f892aba8d78d2e97bc8.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tồ",
-          "url": "https://gavang33.ag/truc-tiep/liverpool-u19-vs-fc-porto-u19-luc-2200-ngay-09-12-2026-4wyrn4h6g6yvq86?anchorId=6aa14fd12a33b8ed65eea01c",
-          "referer": "https://gavang33.ag/truc-tiep/liverpool-u19-vs-fc-porto-u19-luc-2200-ngay-09-12-2026-4wyrn4h6g6yvq86?anchorId=6aa14fd12a33b8ed65eea01c"
-        }
-      ]
-    },
-    {
-      "id": "m_23",
-      "league": "GCC Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:30",
-      "home_name": "Shab Hadramawt",
-      "home_logo": "https://img.cltvap.cc/football/team/027f6ca62481fb9c052f5022f166b850.jfif",
-      "away_name": "Neom SC",
-      "away_logo": "https://img.cltvap.cc/football/team/e5516d35314acec9169f33834a199842.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Péo",
-          "url": "https://gavang33.ag/truc-tiep/shab-hadramawt-vs-neom-sc-luc-2230-ngay-09-12-2026-dj2ryoh7vz5yq1z?anchorId=6a78aab67e077ab7a1f9af59",
-          "referer": "https://gavang33.ag/truc-tiep/shab-hadramawt-vs-neom-sc-luc-2230-ngay-09-12-2026-dj2ryoh7vz5yq1z?anchorId=6a78aab67e077ab7a1f9af59"
-        }
-      ]
-    },
-    {
-      "id": "m_24",
-      "league": "AFC Champions League Two",
-      "status": "SẮP ĐÁ",
-      "kickoff": "23:00",
-      "home_name": "Al Wahda(UAE)",
-      "home_logo": "https://img.cltvap.cc/football/team/21da55d164e80f29bdfd9f8cef55a76b.png",
-      "away_name": "Nasaf Qarshi",
-      "away_logo": "https://img.cltvap.cc/football/team/bef3a45bcf56447c8acfb7b077820022.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Quỷ",
-          "url": "https://gavang33.ag/truc-tiep/al-wahdauae-vs-nasaf-qarshi-luc-2300-ngay-09-12-2026-jw2r09hkepnlrz8?anchorId=6a9fea8c419a47d5e57cb68d",
-          "referer": "https://gavang33.ag/truc-tiep/al-wahdauae-vs-nasaf-qarshi-luc-2300-ngay-09-12-2026-jw2r09hkepnlrz8?anchorId=6a9fea8c419a47d5e57cb68d"
-        }
-      ]
-    },
-    {
-      "id": "m_25",
-      "league": "AFC Champions League Two",
-      "status": "SẮP ĐÁ",
-      "kickoff": "23:00",
-      "home_name": "Al Khaldiya",
-      "home_logo": "https://img.cltvap.cc/football/team/648d61541736aa2c89fc96fcb19ac852.png",
-      "away_name": "Al Kuwait SC",
-      "away_logo": "https://img.cltvap.cc/football/team/b292fe77f1c6c63d12782e565ea3e92f.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Ngố",
-          "url": "https://gavang33.ag/truc-tiep/al-khaldiya-vs-al-kuwait-sc-luc-2300-ngay-09-12-2026-zp5rzghgn273q82?anchorId=6aa136bffcdef77bf7fcc812",
-          "referer": "https://gavang33.ag/truc-tiep/al-khaldiya-vs-al-kuwait-sc-luc-2300-ngay-09-12-2026-zp5rzghgn273q82?anchorId=6aa136bffcdef77bf7fcc812"
-        }
-      ]
-    },
-    {
-      "id": "m_26",
-      "league": "AFC Champions League Two",
-      "status": "SẮP ĐÁ",
-      "kickoff": "23:00",
-      "home_name": "Al-Rayyan Sports Club",
-      "home_logo": "https://img.cltvap.cc/football/team/d36d53da32742efb1d00f27e959603a0.png",
-      "away_name": "Al Taawoun",
-      "away_logo": "https://img.cltvap.cc/football/team/440da1fad5d16ada9a9742bf5d14c98e.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Son",
-          "url": "https://gavang33.ag/truc-tiep/al-rayyan-sports-club-vs-al-taawoun-luc-2300-ngay-09-12-2026-3glrw7hnxlj0qdy?anchorId=69fc581d696b57b6f1dae269",
-          "referer": "https://gavang33.ag/truc-tiep/al-rayyan-sports-club-vs-al-taawoun-luc-2300-ngay-09-12-2026-3glrw7hnxlj0qdy?anchorId=69fc581d696b57b6f1dae269"
-        }
-      ]
-    },
-    {
-      "id": "m_27",
-      "league": "AFC Champions League Two",
-      "status": "SẮP ĐÁ",
-      "kickoff": "23:00",
-      "home_name": "Al Nahda SC",
-      "home_logo": "https://img.cltvap.cc/football/team/39af905c31d621f47d12b2fad242cdbd.png",
-      "away_name": "Al-Faisaly Amman",
-      "away_logo": "https://img.cltvap.cc/football/team/d73fc6a782904bb6819be4e0e86e8a55.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Gáy",
-          "url": "https://gavang33.ag/truc-tiep/al-nahda-sc-vs-al-faisaly-amman-luc-2300-ngay-09-12-2026-4jwq2ghn80v5m0v?anchorId=6a68b4c60f5c6246168b1fa1",
-          "referer": "https://gavang33.ag/truc-tiep/al-nahda-sc-vs-al-faisaly-amman-luc-2300-ngay-09-12-2026-4jwq2ghn80v5m0v?anchorId=6a68b4c60f5c6246168b1fa1"
-        }
-      ]
-    },
-    {
-      "id": "m_28",
-      "league": "FIFA Intercontinental Cup",
-      "status": "SẮP ĐÁ",
-      "kickoff": "00:00",
-      "home_name": "Palmeiras - SP",
-      "home_logo": "https://img.cltvap.cc/football/team/e6a85b64d28f448601e90857eb799140.png",
-      "away_name": "Toluca",
-      "away_logo": "https://img.cltvap.cc/football/team/725ccd5793be6b4f8dd917170dd17d04.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Kiêu",
-          "url": "https://gavang33.ag/truc-tiep/palmeiras-sp-vs-toluca-luc-0000-ngay-10-12-2026-l5ergphkoxvxr8k?anchorId=6a955bd5c8262fd0d7ecee7a",
-          "referer": "https://gavang33.ag/truc-tiep/palmeiras-sp-vs-toluca-luc-0000-ngay-10-12-2026-l5ergphkoxvxr8k?anchorId=6a955bd5c8262fd0d7ecee7a"
-        }
-      ]
-    },
-    {
-      "id": "m_29",
-      "league": "UEFA Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "00:45",
-      "home_name": "Real Betis",
-      "home_logo": "https://img.cltvap.cc/football/team/79d543e6fcea4e8083e30af82380a747.png",
-      "away_name": "Como",
-      "away_logo": "https://img.cltvap.cc/football/team/1c6cbee0ec814ae9bd3748ecaadf2cd9.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Péo",
-          "url": "https://gavang33.ag/truc-tiep/real-betis-vs-como-luc-0045-ngay-10-12-2026-23xmvkh6e10dqg8?anchorId=6a78aab67e077ab7a1f9af59",
-          "referer": "https://gavang33.ag/truc-tiep/real-betis-vs-como-luc-0045-ngay-10-12-2026-23xmvkh6e10dqg8?anchorId=6a78aab67e077ab7a1f9af59"
-        }
-      ]
-    },
-    {
-      "id": "m_30",
-      "league": "UEFA Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "00:45",
-      "home_name": "Slovan Bratislava",
-      "home_logo": "https://img.cltvap.cc/football/team/8e220a74791be9e0eb13507f0ce444db.png",
-      "away_name": "FC Shakhtar Donetsk",
-      "away_logo": "https://img.cltvap.cc/football/team/141bcf6ab6d0bc7b8c67dc5eeb9f347d.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Bệu",
-          "url": "https://gavang33.ag/truc-tiep/slovan-bratislava-vs-fc-shakhtar-donetsk-luc-0045-ngay-10-12-2026-zp5rzghgnv34q82?anchorId=69fc585e696b57b6f1dae26b",
-          "referer": "https://gavang33.ag/truc-tiep/slovan-bratislava-vs-fc-shakhtar-donetsk-luc-0045-ngay-10-12-2026-zp5rzghgnv34q82?anchorId=69fc585e696b57b6f1dae26b"
-        }
-      ]
-    },
-    {
-      "id": "m_31",
-      "league": "Spanish La Liga",
-      "status": "SẮP ĐÁ",
-      "kickoff": "02:00",
-      "home_name": "Rayo Vallecano",
-      "home_logo": "https://img.cltvap.cc/football/team/4ab33f89575c48eca7f3026fcc782b93.png",
-      "away_name": "Athletic Club",
-      "away_logo": "https://img.cltvap.cc/football/team/8481bb738ac4bcf8ebe707613d1577b0.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tốc",
-          "url": "https://gavang33.ag/truc-tiep/rayo-vallecano-vs-athletic-club-luc-0200-ngay-10-12-2026-4wyrn4h6n9enq86?anchorId=69fcb2b17f55d5be198f16aa",
-          "referer": "https://gavang33.ag/truc-tiep/rayo-vallecano-vs-athletic-club-luc-0200-ngay-10-12-2026-4wyrn4h6n9enq86?anchorId=69fcb2b17f55d5be198f16aa"
-        }
-      ]
-    },
-    {
-      "id": "m_32",
-      "league": "UEFA Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "03:00",
-      "home_name": "Arsenal",
-      "home_logo": "https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
-      "away_name": "Real Madrid",
-      "away_logo": "https://img.cltvap.cc/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Phệ + Gà Siêu Quỷ",
-          "url": "https://gavang33.ag/truc-tiep/arsenal-vs-real-madrid-luc-0300-ngay-10-12-2026-ednm9whwjy6dryo?anchorId=6a2412365aa4c65a86c08fb5",
-          "referer": "https://gavang33.ag/truc-tiep/arsenal-vs-real-madrid-luc-0300-ngay-10-12-2026-ednm9whwjy6dryo?anchorId=6a2412365aa4c65a86c08fb5"
-        }
-      ]
-    },
-    {
-      "id": "m_33",
-      "league": "UEFA Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "03:00",
-      "home_name": "Borussia Dortmund",
-      "home_logo": "https://img.cltvap.cc/football/team/7bdb9eee769c433798a9be5a4fc32792.png",
-      "away_name": "Inter Milan",
-      "away_logo": "https://img.cltvap.cc/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Ô Long",
-          "url": "https://gavang33.ag/truc-tiep/borussia-dortmund-vs-inter-milan-luc-0300-ngay-10-12-2026-l7oqdehgvw39r51?anchorId=6a31da2f9a2eb0e4aaedf62e",
-          "referer": "https://gavang33.ag/truc-tiep/borussia-dortmund-vs-inter-milan-luc-0300-ngay-10-12-2026-l7oqdehgvw39r51?anchorId=6a31da2f9a2eb0e4aaedf62e"
-        }
-      ]
-    },
-    {
-      "id": "m_34",
-      "league": "UEFA Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "03:00",
-      "home_name": "LASK Linz",
-      "home_logo": "https://img.cltvap.cc/football/team/5d33f831f779428858138d28c9dd4480.png",
-      "away_name": "Fenerbahce",
-      "away_logo": "https://img.cltvap.cc/football/team/dff00f1fd4a7dd2feac000b462416867.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tồ",
-          "url": "https://gavang33.ag/truc-tiep/lask-linz-vs-fenerbahce-luc-0300-ngay-10-12-2026-4wyrn4h6jponq86?anchorId=6aa14fd12a33b8ed65eea01c",
-          "referer": "https://gavang33.ag/truc-tiep/lask-linz-vs-fenerbahce-luc-0300-ngay-10-12-2026-4wyrn4h6jponq86?anchorId=6aa14fd12a33b8ed65eea01c"
-        }
-      ]
-    },
-    {
-      "id": "m_35",
-      "league": "UEFA Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "03:00",
-      "home_name": "RC Lens",
-      "home_logo": "https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png",
-      "away_name": "FK Bodo/Glimt",
-      "away_logo": "https://img.cltvap.cc/football/team/a5d30c2b77c64d21bd369c2e91c14c49.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Mõm",
-          "url": "https://gavang33.ag/truc-tiep/rc-lens-vs-fk-bodoglimt-luc-0300-ngay-10-12-2026-dj2ryohlw6ewq1z?anchorId=6ac6623d35fd50989491e855",
-          "referer": "https://gavang33.ag/truc-tiep/rc-lens-vs-fk-bodoglimt-luc-0300-ngay-10-12-2026-dj2ryohlw6ewq1z?anchorId=6ac6623d35fd50989491e855"
-        }
-      ]
-    },
-    {
-      "id": "m_36",
-      "league": "UEFA Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "03:00",
-      "home_name": "Liverpool",
-      "home_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
-      "away_name": "FC Porto",
-      "away_logo": "https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Gáy",
-          "url": "https://gavang33.ag/truc-tiep/liverpool-vs-fc-porto-luc-0300-ngay-10-12-2026-x7lm7phjlyz9m2w?anchorId=6a68b4c60f5c6246168b1fa1",
-          "referer": "https://gavang33.ag/truc-tiep/liverpool-vs-fc-porto-luc-0300-ngay-10-12-2026-x7lm7phjlyz9m2w?anchorId=6a68b4c60f5c6246168b1fa1"
-        }
-      ]
-    },
-    {
-      "id": "m_37",
-      "league": "UEFA Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "03:00",
-      "home_name": "PSV Eindhoven",
-      "home_logo": "https://img.cltvap.cc/football/team/161a341db6e5466e93700c31403bcdc3.png",
-      "away_name": "Atletico Madrid",
-      "away_logo": "https://img.cltvap.cc/football/team/10cc5b7340144b8eb8238166e64bd62f.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Ngố",
-          "url": "https://gavang33.ag/truc-tiep/psv-eindhoven-vs-atletico-madrid-luc-0300-ngay-10-12-2026-8yomo4h1wl1eq0j?anchorId=6aa136bffcdef77bf7fcc812",
-          "referer": "https://gavang33.ag/truc-tiep/psv-eindhoven-vs-atletico-madrid-luc-0300-ngay-10-12-2026-8yomo4h1wl1eq0j?anchorId=6aa136bffcdef77bf7fcc812"
-        }
-      ]
-    },
-    {
-      "id": "m_38",
-      "league": "UEFA Champions League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "03:00",
-      "home_name": "VfB Stuttgart",
-      "home_logo": "https://img.cltvap.cc/football/team/58d10af2e12e4ed18ee9de02c0c4235e.png",
-      "away_name": "LOSC Lille",
-      "away_logo": "https://img.cltvap.cc/football/team/88276c7b79264337a84f3996acb57233.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Nhí",
-          "url": "https://gavang33.ag/truc-tiep/vfb-stuttgart-vs-losc-lille-luc-0300-ngay-10-12-2026-318q66hx9y15qo9?anchorId=6aa14ecd419a47d5e57cb691",
-          "referer": "https://gavang33.ag/truc-tiep/vfb-stuttgart-vs-losc-lille-luc-0300-ngay-10-12-2026-318q66hx9y15qo9?anchorId=6aa14ecd419a47d5e57cb691"
-        }
-      ]
-    },
-    {
-      "id": "m_39",
       "league": "International Friendly",
       "status": "SẮP ĐÁ",
       "kickoff": "06:00",
@@ -705,7 +21,7 @@
       ]
     },
     {
-      "id": "m_40",
+      "id": "m_2",
       "league": "Categoría Primera A",
       "status": "SẮP ĐÁ",
       "kickoff": "07:30",
@@ -723,7 +39,7 @@
       ]
     },
     {
-      "id": "m_41",
+      "id": "m_3",
       "league": "Costa Rica Primera Division",
       "status": "SẮP ĐÁ",
       "kickoff": "09:00",
@@ -741,7 +57,7 @@
       ]
     },
     {
-      "id": "m_42",
+      "id": "m_4",
       "league": "Thai League Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "15:00",
@@ -759,7 +75,7 @@
       ]
     },
     {
-      "id": "m_43",
+      "id": "m_5",
       "league": "Azerbaijan First Division",
       "status": "SẮP ĐÁ",
       "kickoff": "17:00",
@@ -777,7 +93,7 @@
       ]
     },
     {
-      "id": "m_44",
+      "id": "m_6",
       "league": "Asean Club Championship Shopee Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "18:30",
@@ -795,7 +111,7 @@
       ]
     },
     {
-      "id": "m_45",
+      "id": "m_7",
       "league": "Indian Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "18:30",
@@ -813,7 +129,7 @@
       ]
     },
     {
-      "id": "m_46",
+      "id": "m_8",
       "league": "Indonesian Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "19:00",
@@ -831,7 +147,7 @@
       ]
     },
     {
-      "id": "m_47",
+      "id": "m_9",
       "league": "Asean Club Championship Shopee Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "19:00",
@@ -849,7 +165,7 @@
       ]
     },
     {
-      "id": "m_48",
+      "id": "m_10",
       "league": "Asean Club Championship Shopee Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "19:30",
@@ -867,7 +183,7 @@
       ]
     },
     {
-      "id": "m_49",
+      "id": "m_11",
       "league": "Saudi Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "19:30",
@@ -890,7 +206,7 @@
       ]
     },
     {
-      "id": "m_50",
+      "id": "m_12",
       "league": "FIFA U17 World Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -908,7 +224,7 @@
       ]
     },
     {
-      "id": "m_51",
+      "id": "m_13",
       "league": "Indian Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -926,7 +242,7 @@
       ]
     },
     {
-      "id": "m_52",
+      "id": "m_14",
       "league": "Azerbaijan First Division",
       "status": "SẮP ĐÁ",
       "kickoff": "21:30",
@@ -944,7 +260,7 @@
       ]
     },
     {
-      "id": "m_53",
+      "id": "m_15",
       "league": "Saudi Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:45",
@@ -962,25 +278,7 @@
       ]
     },
     {
-      "id": "m_54",
-      "league": "Egyptian Premier League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:00",
-      "home_name": "Petrojet",
-      "home_logo": "https://img.cltvap.cc/football/team/f81f7bb9cf129a0f1c66880d7fba5d7b.png",
-      "away_name": "Pyramids FC",
-      "away_logo": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Bệu",
-          "url": "https://gavang33.ag/truc-tiep/petrojet-vs-pyramids-fc-luc-2200-ngay-10-12-2026-y39mp1h62g89moj?anchorId=69fc585e696b57b6f1dae26b",
-          "referer": "https://gavang33.ag/truc-tiep/petrojet-vs-pyramids-fc-luc-2200-ngay-10-12-2026-y39mp1h62g89moj?anchorId=69fc585e696b57b6f1dae26b"
-        }
-      ]
-    },
-    {
-      "id": "m_55",
+      "id": "m_16",
       "league": "Egyptian Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -998,7 +296,7 @@
       ]
     },
     {
-      "id": "m_56",
+      "id": "m_17",
       "league": "FIFA U17 World Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -1016,7 +314,7 @@
       ]
     },
     {
-      "id": "m_57",
+      "id": "m_18",
       "league": "UEFA Champions League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:30",
@@ -1030,6 +328,690 @@
           "label": "BLV Gà Siêu Kiêu",
           "url": "https://gavang33.ag/truc-tiep/fc-kairat-almaty-vs-cs-universitatea-craiova-luc-2230-ngay-10-12-2026-8yomo4h1wn7vq0j?anchorId=6a955bd5c8262fd0d7ecee7a",
           "referer": "https://gavang33.ag/truc-tiep/fc-kairat-almaty-vs-cs-universitatea-craiova-luc-2230-ngay-10-12-2026-8yomo4h1wn7vq0j?anchorId=6a955bd5c8262fd0d7ecee7a"
+        }
+      ]
+    },
+    {
+      "id": "m_19",
+      "league": "UEFA Europa League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "00:45",
+      "home_name": "Anderlecht",
+      "home_logo": "https://img.cltvap.cc/football/team/314b79b01ab66f6cc42c405b64791498.png",
+      "away_name": "TSG Hoffenheim",
+      "away_logo": "https://img.cltvap.cc/football/team/b8e6ee09d2414834b547c3a955dab99b.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Mõm",
+          "url": "https://gavang33.ag/truc-tiep/anderlecht-vs-tsg-hoffenheim-luc-0045-ngay-11-12-2026-1l4rjnh98v6nm7v?anchorId=6ac6623d35fd50989491e855",
+          "referer": "https://gavang33.ag/truc-tiep/anderlecht-vs-tsg-hoffenheim-luc-0045-ngay-11-12-2026-1l4rjnh98v6nm7v?anchorId=6ac6623d35fd50989491e855"
+        }
+      ]
+    },
+    {
+      "id": "m_20",
+      "league": "UEFA Europa League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "00:45",
+      "home_name": "Ararat-Armenia FC",
+      "home_logo": "https://img.cltvap.cc/football/team/445b142144eafa15449f92563fd1b978.png",
+      "away_name": "NEC Nijmegen",
+      "away_logo": "https://img.cltvap.cc/football/team/d22de494a1ff648e90892c249c5aed12.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Tốc",
+          "url": "https://gavang33.ag/truc-tiep/ararat-armenia-fc-vs-nec-nijmegen-luc-0045-ngay-11-12-2026-ednm9whwj1kpryo?anchorId=69fcb2b17f55d5be198f16aa",
+          "referer": "https://gavang33.ag/truc-tiep/ararat-armenia-fc-vs-nec-nijmegen-luc-0045-ngay-11-12-2026-ednm9whwj1kpryo?anchorId=69fcb2b17f55d5be198f16aa"
+        }
+      ]
+    },
+    {
+      "id": "m_21",
+      "league": "UEFA Europa League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "00:45",
+      "home_name": "AZ Alkmaar",
+      "home_logo": "https://img.cltvap.cc/football/team/e52b745126bbb6bdddc90b91b44413ae.png",
+      "away_name": "Sturm Graz",
+      "away_logo": "https://img.cltvap.cc/football/team/4cc9044aed34f71c4e79bd260ea938fb.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Tồ",
+          "url": "https://gavang33.ag/truc-tiep/az-alkmaar-vs-sturm-graz-luc-0045-ngay-11-12-2026-dn1m1ghl564wmoe?anchorId=6aa14fd12a33b8ed65eea01c",
+          "referer": "https://gavang33.ag/truc-tiep/az-alkmaar-vs-sturm-graz-luc-0045-ngay-11-12-2026-dn1m1ghl564wmoe?anchorId=6aa14fd12a33b8ed65eea01c"
+        }
+      ]
+    },
+    {
+      "id": "m_22",
+      "league": "UEFA Europa League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "00:45",
+      "home_name": "NK Publikum Celje",
+      "home_logo": "https://img.cltvap.cc/football/team/a893553fb0ef04426d914ac3eb07433b.png",
+      "away_name": "Olympiacos Piraeus",
+      "away_logo": "https://img.cltvap.cc/football/team/1df992d91eb0877558c872a18ea605f0.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Nhí",
+          "url": "https://gavang33.ag/truc-tiep/nk-publikum-celje-vs-olympiacos-piraeus-luc-0045-ngay-11-12-2026-ednm9whwj19pryo?anchorId=6aa14ecd419a47d5e57cb691",
+          "referer": "https://gavang33.ag/truc-tiep/nk-publikum-celje-vs-olympiacos-piraeus-luc-0045-ngay-11-12-2026-ednm9whwj19pryo?anchorId=6aa14ecd419a47d5e57cb691"
+        }
+      ]
+    },
+    {
+      "id": "m_23",
+      "league": "UEFA Europa League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "00:45",
+      "home_name": "Hapoel Beer Sheva",
+      "home_logo": "https://img.cltvap.cc/football/team/8ec7fbdf73ede9a83738f1382bcc1353.png",
+      "away_name": "Juventus",
+      "away_logo": "https://img.cltvap.cc/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Ô Long",
+          "url": "https://gavang33.ag/truc-tiep/hapoel-beer-sheva-vs-juventus-luc-0045-ngay-11-12-2026-n54qllhnlvxwqvy?anchorId=6a31da2f9a2eb0e4aaedf62e",
+          "referer": "https://gavang33.ag/truc-tiep/hapoel-beer-sheva-vs-juventus-luc-0045-ngay-11-12-2026-n54qllhnlvxwqvy?anchorId=6a31da2f9a2eb0e4aaedf62e"
+        }
+      ]
+    },
+    {
+      "id": "m_24",
+      "league": "UEFA Europa League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "00:45",
+      "home_name": "Jagiellonia Bialystok",
+      "home_logo": "https://img.cltvap.cc/football/team/b0fa01690e4a5c944c861b245b42d5b4.png",
+      "away_name": "Crystal Palace",
+      "away_logo": "https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Gáy",
+          "url": "https://gavang33.ag/truc-tiep/jagiellonia-bialystok-vs-crystal-palace-luc-0045-ngay-11-12-2026-k82rekhg5lozrep?anchorId=6a68b4c60f5c6246168b1fa1",
+          "referer": "https://gavang33.ag/truc-tiep/jagiellonia-bialystok-vs-crystal-palace-luc-0045-ngay-11-12-2026-k82rekhg5lozrep?anchorId=6a68b4c60f5c6246168b1fa1"
+        }
+      ]
+    },
+    {
+      "id": "m_25",
+      "league": "UEFA Champions League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "00:45",
+      "home_name": "SC Freiburg",
+      "home_logo": "https://img.cltvap.cc/football/team/ada3b68a2041492b93106bce7e5ee986.png",
+      "away_name": "Panathinaikos",
+      "away_logo": "https://img.cltvap.cc/football/team/bd7aa5be4c2c9a2f20e6597ee2c1738b.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Kiêu",
+          "url": "https://gavang33.ag/truc-tiep/sc-freiburg-vs-panathinaikos-luc-0045-ngay-11-12-2026-6ypq3nhv2xlnmd7?anchorId=6a955bd5c8262fd0d7ecee7a",
+          "referer": "https://gavang33.ag/truc-tiep/sc-freiburg-vs-panathinaikos-luc-0045-ngay-11-12-2026-6ypq3nhv2xlnmd7?anchorId=6a955bd5c8262fd0d7ecee7a"
+        }
+      ]
+    },
+    {
+      "id": "m_26",
+      "league": "UEFA Europa League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "00:45",
+      "home_name": "Marseille",
+      "home_logo": "https://img.cltvap.cc/football/team/bf38710e138f43618dac312e088195bd.png",
+      "away_name": "RC Celta",
+      "away_logo": "https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Péo",
+          "url": "https://gavang33.ag/truc-tiep/marseille-vs-rc-celta-luc-0045-ngay-11-12-2026-23xmvkh6e74zqg8?anchorId=6a78aab67e077ab7a1f9af59",
+          "referer": "https://gavang33.ag/truc-tiep/marseille-vs-rc-celta-luc-0045-ngay-11-12-2026-23xmvkh6e74zqg8?anchorId=6a78aab67e077ab7a1f9af59"
+        }
+      ]
+    },
+    {
+      "id": "m_27",
+      "league": "UEFA Champions League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "00:45",
+      "home_name": "Riga FC",
+      "home_logo": "https://img.cltvap.cc/football/team/b7413988c01bdaac56c8118536bdd073.png",
+      "away_name": "Atalanta",
+      "away_logo": "https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Bệu",
+          "url": "https://gavang33.ag/truc-tiep/riga-fc-vs-atalanta-luc-0045-ngay-11-12-2026-1l4rjnh98veom7v?anchorId=69fc585e696b57b6f1dae26b",
+          "referer": "https://gavang33.ag/truc-tiep/riga-fc-vs-atalanta-luc-0045-ngay-11-12-2026-1l4rjnh98veom7v?anchorId=69fc585e696b57b6f1dae26b"
+        }
+      ]
+    },
+    {
+      "id": "m_28",
+      "league": "UEFA Europa League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "00:45",
+      "home_name": "Stade Rennais FC",
+      "home_logo": "https://img.cltvap.cc/football/team/d845beab75524154b179cfb4f70da4e5.png",
+      "away_name": "Dinamo Zagreb",
+      "away_logo": "https://img.cltvap.cc/football/team/b22d9b2c5fc8d98df9194a9c5d66ec83.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Ngố",
+          "url": "https://gavang33.ag/truc-tiep/stade-rennais-fc-vs-dinamo-zagreb-luc-0045-ngay-11-12-2026-pxwrxlhy6d20ryk?anchorId=6aa136bffcdef77bf7fcc812",
+          "referer": "https://gavang33.ag/truc-tiep/stade-rennais-fc-vs-dinamo-zagreb-luc-0045-ngay-11-12-2026-pxwrxlhy6d20ryk?anchorId=6aa136bffcdef77bf7fcc812"
+        }
+      ]
+    },
+    {
+      "id": "m_29",
+      "league": "UEFA Europa League",
+      "status": "LIVE",
+      "kickoff": "03:00",
+      "home_name": "AC Milan",
+      "home_logo": "https://img.cltvap.cc/football/team/4fda9a77bc9c4d8c97d68f792dbb95d1.png",
+      "away_name": "Sunderland",
+      "away_logo": "https://img.cltvap.cc/football/team/9b111ad58ebc40b6bbcc47414b204d87.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Gáy",
+          "url": "https://gavang33.ag/truc-tiep/ac-milan-vs-sunderland-luc-0300-ngay-11-12-2026-x7lm7phjl4k8m2w?anchorId=6a68b4c60f5c6246168b1fa1",
+          "referer": "https://gavang33.ag/truc-tiep/ac-milan-vs-sunderland-luc-0300-ngay-11-12-2026-x7lm7phjl4k8m2w?anchorId=6a68b4c60f5c6246168b1fa1"
+        }
+      ]
+    },
+    {
+      "id": "m_30",
+      "league": "UEFA Europa League",
+      "status": "LIVE",
+      "kickoff": "03:00",
+      "home_name": "Bayer 04 Leverkusen",
+      "home_logo": "https://img.cltvap.cc/football/team/dde60194018144009e079fc9c0af9090.png",
+      "away_name": "Besiktas JK",
+      "away_logo": "https://img.cltvap.cc/football/team/12f2f63f8c3bda08b4a9f0a68ff1be85.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Kiêu",
+          "url": "https://gavang33.ag/truc-tiep/bayer-04-leverkusen-vs-besiktas-jk-luc-0300-ngay-11-12-2026-l7oqdehgv76nr51?anchorId=6a955bd5c8262fd0d7ecee7a",
+          "referer": "https://gavang33.ag/truc-tiep/bayer-04-leverkusen-vs-besiktas-jk-luc-0300-ngay-11-12-2026-l7oqdehgv76nr51?anchorId=6a955bd5c8262fd0d7ecee7a"
+        }
+      ]
+    },
+    {
+      "id": "m_31",
+      "league": "UEFA Europa League",
+      "status": "LIVE",
+      "kickoff": "03:00",
+      "home_name": "Benfica",
+      "home_logo": "https://img.cltvap.cc/football/team/c7b9623315a04acbbb4666f4b6518845.png",
+      "away_name": "OFI Crete FC",
+      "away_logo": "https://img.cltvap.cc/football/team/140cf7a2a4354a4a9f9ead6c9a4de6fa.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Ô Long",
+          "url": "https://gavang33.ag/truc-tiep/benfica-vs-ofi-crete-fc-luc-0300-ngay-11-12-2026-pxwrxlhy6d1vryk?anchorId=6a31da2f9a2eb0e4aaedf62e",
+          "referer": "https://gavang33.ag/truc-tiep/benfica-vs-ofi-crete-fc-luc-0300-ngay-11-12-2026-pxwrxlhy6d1vryk?anchorId=6a31da2f9a2eb0e4aaedf62e"
+        }
+      ]
+    },
+    {
+      "id": "m_32",
+      "league": "UEFA Europa League",
+      "status": "LIVE",
+      "kickoff": "03:00",
+      "home_name": "Bournemouth AFC",
+      "home_logo": "https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png",
+      "away_name": "FC Viktoria Plzeň",
+      "away_logo": "https://img.cltvap.cc/football/team/612bde1cd51faba4b31a568ea5bce334.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Quỷ",
+          "url": "https://gavang33.ag/truc-tiep/bournemouth-afc-vs-fc-viktoria-plze-luc-0300-ngay-11-12-2026-zp5rzghgn87gq82?anchorId=6a9fea8c419a47d5e57cb68d",
+          "referer": "https://gavang33.ag/truc-tiep/bournemouth-afc-vs-fc-viktoria-plze-luc-0300-ngay-11-12-2026-zp5rzghgn87gq82?anchorId=6a9fea8c419a47d5e57cb68d"
+        }
+      ]
+    },
+    {
+      "id": "m_33",
+      "league": "UEFA Europa League",
+      "status": "LIVE",
+      "kickoff": "03:00",
+      "home_name": "Levski Sofia",
+      "home_logo": "https://img.cltvap.cc/football/team/8dbd61602ca445f0b51ab75962031d4a.png",
+      "away_name": "Lillestrom",
+      "away_logo": "https://img.cltvap.cc/football/team/f46fa570a21dc0f62e327d211a98ebaa.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Nhí",
+          "url": "https://gavang33.ag/truc-tiep/levski-sofia-vs-lillestrom-luc-0300-ngay-11-12-2026-4jwq2ghn8lx2m0v?anchorId=6aa14ecd419a47d5e57cb691",
+          "referer": "https://gavang33.ag/truc-tiep/levski-sofia-vs-lillestrom-luc-0300-ngay-11-12-2026-4jwq2ghn8lx2m0v?anchorId=6aa14ecd419a47d5e57cb691"
+        }
+      ]
+    },
+    {
+      "id": "m_34",
+      "league": "UEFA Europa League",
+      "status": "LIVE",
+      "kickoff": "03:00",
+      "home_name": "Lyon",
+      "home_logo": "https://img.cltvap.cc/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png",
+      "away_name": "Union Saint-Gilloise",
+      "away_logo": "https://img.cltvap.cc/football/team/b796af8f1a3f43d5d56f4a4255b87260.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Mõm",
+          "url": "https://gavang33.ag/truc-tiep/lyon-vs-union-saint-gilloise-luc-0300-ngay-11-12-2026-dj2ryohlw8ndq1z?anchorId=6ac6623d35fd50989491e855",
+          "referer": "https://gavang33.ag/truc-tiep/lyon-vs-union-saint-gilloise-luc-0300-ngay-11-12-2026-dj2ryohlw8ndq1z?anchorId=6ac6623d35fd50989491e855"
+        }
+      ]
+    },
+    {
+      "id": "m_35",
+      "league": "UEFA Champions League",
+      "status": "LIVE",
+      "kickoff": "03:00",
+      "home_name": "Sint-Truidense",
+      "home_logo": "https://img.cltvap.cc/football/team/cd4b9f1063c75c9d151ccd545aed740c.png",
+      "away_name": "AFC Ajax",
+      "away_logo": "https://img.cltvap.cc/football/team/187929503752357480bce47813a9741f.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Tồ",
+          "url": "https://gavang33.ag/truc-tiep/sint-truidense-vs-afc-ajax-luc-0300-ngay-11-12-2026-zp5rzghgn8x9q82?anchorId=6aa14fd12a33b8ed65eea01c",
+          "referer": "https://gavang33.ag/truc-tiep/sint-truidense-vs-afc-ajax-luc-0300-ngay-11-12-2026-zp5rzghgn8x9q82?anchorId=6aa14fd12a33b8ed65eea01c"
+        }
+      ]
+    },
+    {
+      "id": "m_36",
+      "league": "UEFA Champions League",
+      "status": "LIVE",
+      "kickoff": "03:00",
+      "home_name": "Brighton Hove Albion",
+      "home_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
+      "away_name": "AS Monaco",
+      "away_logo": "https://img.cltvap.cc/football/team/ef6e6571516e4389acafc239e71462bf.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Ngố",
+          "url": "https://gavang33.ag/truc-tiep/brighton-hove-albion-vs-as-monaco-luc-0300-ngay-11-12-2026-318q66hx9lkoqo9?anchorId=6aa136bffcdef77bf7fcc812",
+          "referer": "https://gavang33.ag/truc-tiep/brighton-hove-albion-vs-as-monaco-luc-0300-ngay-11-12-2026-318q66hx9lkoqo9?anchorId=6aa136bffcdef77bf7fcc812"
+        }
+      ]
+    },
+    {
+      "id": "m_37",
+      "league": "UEFA Europa League",
+      "status": "LIVE",
+      "kickoff": "03:00",
+      "home_name": "Real Sociedad",
+      "home_logo": "https://img.cltvap.cc/football/team/7a53e6d23881468e94c000bc6db40c3a.png",
+      "away_name": "SCU Torreense",
+      "away_logo": "https://img.cltvap.cc/football/team/3555977b288a6b8b02f876b0e5a1da53.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Péo",
+          "url": "https://gavang33.ag/truc-tiep/real-sociedad-vs-scu-torreense-luc-0300-ngay-11-12-2026-3glrw7hnxdl7qdy?anchorId=6a78aab67e077ab7a1f9af59",
+          "referer": "https://gavang33.ag/truc-tiep/real-sociedad-vs-scu-torreense-luc-0300-ngay-11-12-2026-3glrw7hnxdl7qdy?anchorId=6a78aab67e077ab7a1f9af59"
+        }
+      ]
+    },
+    {
+      "id": "m_38",
+      "league": "UEFA Champions League",
+      "status": "LIVE",
+      "kickoff": "03:00",
+      "home_name": "Thun",
+      "home_logo": "https://img.cltvap.cc/football/team/d4f6838e12860d6a2965457859657006.png",
+      "away_name": "KAA Gent",
+      "away_logo": "https://img.cltvap.cc/football/team/59e9be1ed056bdc0025f6064316485fe.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Bệu",
+          "url": "https://gavang33.ag/truc-tiep/thun-vs-kaa-gent-luc-0300-ngay-11-12-2026-965mkyhkjpo3r1g?anchorId=69fc585e696b57b6f1dae26b",
+          "referer": "https://gavang33.ag/truc-tiep/thun-vs-kaa-gent-luc-0300-ngay-11-12-2026-965mkyhkjpo3r1g?anchorId=69fc585e696b57b6f1dae26b"
+        }
+      ]
+    },
+    {
+      "id": "m_39",
+      "league": "Costa Rica Primera Division",
+      "status": "SẮP ĐÁ",
+      "kickoff": "09:00",
+      "home_name": "Sporting FC",
+      "home_logo": "https://img.cltvap.cc/football/team/168fd080867baf21c901a7eafd92ad41.png",
+      "away_name": "CS Cartagines",
+      "away_logo": "https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Son",
+          "url": "https://gavang33.ag/truc-tiep/sporting-fc-vs-cs-cartagines-luc-0900-ngay-11-12-2026-pxwrxlhl197kryk?anchorId=69fc581d696b57b6f1dae269",
+          "referer": "https://gavang33.ag/truc-tiep/sporting-fc-vs-cs-cartagines-luc-0900-ngay-11-12-2026-pxwrxlhl197kryk?anchorId=69fc581d696b57b6f1dae269"
+        }
+      ]
+    },
+    {
+      "id": "m_40",
+      "league": "Australia W-League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "15:00",
+      "home_name": "WS Wanderers Women",
+      "home_logo": "https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png",
+      "away_name": "Newcastle Jets Women",
+      "away_logo": "https://img.cltvap.cc/football/team/8d5a7e378576b2758496439ce49c7fb6.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Tốc",
+          "url": "https://gavang33.ag/truc-tiep/ws-wanderers-women-vs-newcastle-jets-women-luc-1500-ngay-11-12-2026-3glrw7hnx4e7qdy?anchorId=69fcb2b17f55d5be198f16aa",
+          "referer": "https://gavang33.ag/truc-tiep/ws-wanderers-women-vs-newcastle-jets-women-luc-1500-ngay-11-12-2026-3glrw7hnx4e7qdy?anchorId=69fcb2b17f55d5be198f16aa"
+        }
+      ]
+    },
+    {
+      "id": "m_41",
+      "league": "Aus Champ",
+      "status": "SẮP ĐÁ",
+      "kickoff": "15:30",
+      "home_name": "Preston Lions",
+      "home_logo": "https://img.cltvap.cc/football/team/6dff2291fe2e822de2e8068a182c4759.jpg",
+      "away_name": "South Melbourne",
+      "away_logo": "https://img.cltvap.cc/football/team/3728683390847f335552d077cf0b8752.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Kiêu",
+          "url": "https://gavang33.ag/truc-tiep/preston-lions-vs-south-melbourne-luc-1530-ngay-11-12-2026-318q66h80k8gqo9?anchorId=6a955bd5c8262fd0d7ecee7a",
+          "referer": "https://gavang33.ag/truc-tiep/preston-lions-vs-south-melbourne-luc-1530-ngay-11-12-2026-318q66h80k8gqo9?anchorId=6a955bd5c8262fd0d7ecee7a"
+        }
+      ]
+    },
+    {
+      "id": "m_42",
+      "league": "Australia A-League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "15:40",
+      "home_name": "Adelaide United",
+      "home_logo": "https://img.cltvap.cc/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
+      "away_name": "Macarthur FC",
+      "away_logo": "https://img.cltvap.cc/football/team/cfa3dbe7828b0928285c243375cbae24.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Ô Long",
+          "url": "https://gavang33.ag/truc-tiep/adelaide-united-vs-macarthur-fc-luc-1540-ngay-11-12-2026-4wyrn4h638xvq86?anchorId=6a31da2f9a2eb0e4aaedf62e",
+          "referer": "https://gavang33.ag/truc-tiep/adelaide-united-vs-macarthur-fc-luc-1540-ngay-11-12-2026-4wyrn4h638xvq86?anchorId=6a31da2f9a2eb0e4aaedf62e"
+        }
+      ]
+    },
+    {
+      "id": "m_43",
+      "league": "Australia A-League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "17:45",
+      "home_name": "Perth Glory",
+      "home_logo": "https://img.cltvap.cc/football/team/43f9c122bf617d349407a95d4f709a0d.png",
+      "away_name": "Melbourne City",
+      "away_logo": "https://img.cltvap.cc/football/team/c24f327d053d80fe6584b4c42d5cca13.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Kiêu",
+          "url": "https://gavang33.ag/truc-tiep/perth-glory-vs-melbourne-city-luc-1745-ngay-11-12-2026-pxwrxlhy4gxyryk?anchorId=6a955bd5c8262fd0d7ecee7a",
+          "referer": "https://gavang33.ag/truc-tiep/perth-glory-vs-melbourne-city-luc-1745-ngay-11-12-2026-pxwrxlhy4gxyryk?anchorId=6a955bd5c8262fd0d7ecee7a"
+        }
+      ]
+    },
+    {
+      "id": "m_44",
+      "league": "Vietnam National Champion League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "18:00",
+      "home_name": "Thep Xanh Nam Dinh FC",
+      "home_logo": "https://img.cltvap.cc/football/team/bc5db4dd418cb566a4475649876b55bb.png",
+      "away_name": "Song Lam Nghe An",
+      "away_logo": "https://img.cltvap.cc/football/team/7f95b001711ce3978d498602e1d2c9fd.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Gáy",
+          "url": "https://gavang33.ag/truc-tiep/thep-xanh-nam-dinh-fc-vs-song-lam-nghe-an-luc-1800-ngay-11-12-2026-2y8m4zh5lxeoql0?anchorId=6a68b4c60f5c6246168b1fa1",
+          "referer": "https://gavang33.ag/truc-tiep/thep-xanh-nam-dinh-fc-vs-song-lam-nghe-an-luc-1800-ngay-11-12-2026-2y8m4zh5lxeoql0?anchorId=6a68b4c60f5c6246168b1fa1"
+        }
+      ]
+    },
+    {
+      "id": "m_45",
+      "league": "Saudi Professional League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "18:40",
+      "home_name": "Al Qadsiah",
+      "home_logo": "https://img.cltvap.cc/football/team/bc74439d19c8bbaa17c57406b120b86d.png",
+      "away_name": "Al Fateh",
+      "away_logo": "https://img.cltvap.cc/football/team/ae23ea18931ebe834ef6fe4799572e7f.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Ngố",
+          "url": "https://gavang33.ag/truc-tiep/al-qadsiah-vs-al-fateh-luc-1840-ngay-11-12-2026-1l4rjnh97p96m7v?anchorId=6aa136bffcdef77bf7fcc812",
+          "referer": "https://gavang33.ag/truc-tiep/al-qadsiah-vs-al-fateh-luc-1840-ngay-11-12-2026-1l4rjnh97p96m7v?anchorId=6aa136bffcdef77bf7fcc812"
+        }
+      ]
+    },
+    {
+      "id": "m_46",
+      "league": "Indonesian Championship",
+      "status": "SẮP ĐÁ",
+      "kickoff": "19:00",
+      "home_name": "PSIS Semarang",
+      "home_logo": "https://img.cltvap.cc/football/team/1d9e28ffbeff11319f93a6c396d00537.png",
+      "away_name": "Persiku Kudus",
+      "away_logo": "https://img.cltvap.cc/football/team/ad10831b954a4bb4563dee1ecc91e1bb.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Péo",
+          "url": "https://gavang33.ag/truc-tiep/psis-semarang-vs-persiku-kudus-luc-1900-ngay-11-12-2026-x7lm7phj4dv3m2w?anchorId=6a78aab67e077ab7a1f9af59",
+          "referer": "https://gavang33.ag/truc-tiep/psis-semarang-vs-persiku-kudus-luc-1900-ngay-11-12-2026-x7lm7phj4dv3m2w?anchorId=6a78aab67e077ab7a1f9af59"
+        }
+      ]
+    },
+    {
+      "id": "m_47",
+      "league": "Saudi Arabia Division 1",
+      "status": "SẮP ĐÁ",
+      "kickoff": "19:10",
+      "home_name": "Al-Anwar Club",
+      "home_logo": "https://img.cltvap.cc/football/team/112d2346959358934a9daf50169ba7b4.png",
+      "away_name": "Al Okhdood",
+      "away_logo": "https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Quỷ",
+          "url": "https://gavang33.ag/truc-tiep/al-anwar-club-vs-al-okhdood-luc-1910-ngay-11-12-2026-dj2ryohlozp5q1z?anchorId=6a9fea8c419a47d5e57cb68d",
+          "referer": "https://gavang33.ag/truc-tiep/al-anwar-club-vs-al-okhdood-luc-1910-ngay-11-12-2026-dj2ryohlozp5q1z?anchorId=6a9fea8c419a47d5e57cb68d"
+        }
+      ]
+    },
+    {
+      "id": "m_48",
+      "league": "Vietnam National Champion League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "19:15",
+      "home_name": "The Cong-Viettel",
+      "home_logo": "https://img.cltvap.cc/football/team/840e2d7165cf2a34ec6c65a1fd9b58a9.png",
+      "away_name": "Hanoi FC",
+      "away_logo": "https://img.cltvap.cc/football/team/7146224d9ef4e5d2eb712b4e71bdfaa4.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Mõm",
+          "url": "https://gavang33.ag/truc-tiep/the-cong-viettel-vs-hanoi-fc-luc-1915-ngay-11-12-2026-8yomo4h1nx6dq0j?anchorId=6ac6623d35fd50989491e855",
+          "referer": "https://gavang33.ag/truc-tiep/the-cong-viettel-vs-hanoi-fc-luc-1915-ngay-11-12-2026-8yomo4h1nx6dq0j?anchorId=6ac6623d35fd50989491e855"
+        }
+      ]
+    },
+    {
+      "id": "m_49",
+      "league": "Saudi Arabia Division 1",
+      "status": "SẮP ĐÁ",
+      "kickoff": "19:35",
+      "home_name": "Al Ula FC",
+      "home_logo": "https://img.cltvap.cc/football/team/549d4646fcb8ca785a05d18da7a1c9b7.png",
+      "away_name": "Al Jeel",
+      "away_logo": "https://img.cltvap.cc/football/team/c263c2074d8bb88b9f85b0bd573f2d53.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Tốc",
+          "url": "https://gavang33.ag/truc-tiep/al-ula-fc-vs-al-jeel-luc-1935-ngay-11-12-2026-1l4rjnh97wn7m7v?anchorId=69fcb2b17f55d5be198f16aa",
+          "referer": "https://gavang33.ag/truc-tiep/al-ula-fc-vs-al-jeel-luc-1935-ngay-11-12-2026-1l4rjnh97wn7m7v?anchorId=69fcb2b17f55d5be198f16aa"
+        }
+      ]
+    },
+    {
+      "id": "m_50",
+      "league": "United Arab Emirates Division 1 Group A",
+      "status": "SẮP ĐÁ",
+      "kickoff": "19:40",
+      "home_name": "Al-Jazira Al-Hamra",
+      "home_logo": "https://img.cltvap.cc/football/team/44a360ab3a69a834f2d5732c5b338a18.png",
+      "away_name": "Dibba Al-Hisn",
+      "away_logo": "https://img.cltvap.cc/football/team/e9cf8181898518696cc75b1fa3a34b76.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Nhí",
+          "url": "https://gavang33.ag/truc-tiep/al-jazira-al-hamra-vs-dibba-al-hisn-luc-1940-ngay-11-12-2026-pxwrxlhlp635ryk?anchorId=6aa14ecd419a47d5e57cb691",
+          "referer": "https://gavang33.ag/truc-tiep/al-jazira-al-hamra-vs-dibba-al-hisn-luc-1940-ngay-11-12-2026-pxwrxlhlp635ryk?anchorId=6aa14ecd419a47d5e57cb691"
+        }
+      ]
+    },
+    {
+      "id": "m_51",
+      "league": "Jordan Premier League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "20:00",
+      "home_name": "Al-Baqaa",
+      "home_logo": "https://img.cltvap.cc/football/team/c6ab1000cdf1cf451a95c235150901b0.png",
+      "away_name": "Al-Hussein SC (Irbid)",
+      "away_logo": "https://img.cltvap.cc/football/team/c57a2fc40564fdcb7c1428215105372a.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Bệu",
+          "url": "https://gavang33.ag/truc-tiep/al-baqaa-vs-al-hussein-sc-irbid-luc-2000-ngay-11-12-2026-zp5rzgh377kgq82?anchorId=69fc585e696b57b6f1dae26b",
+          "referer": "https://gavang33.ag/truc-tiep/al-baqaa-vs-al-hussein-sc-irbid-luc-2000-ngay-11-12-2026-zp5rzgh377kgq82?anchorId=69fc585e696b57b6f1dae26b"
+        }
+      ]
+    },
+    {
+      "id": "m_52",
+      "league": "Saudi Arabia Division 1",
+      "status": "SẮP ĐÁ",
+      "kickoff": "21:35",
+      "home_name": "Hajer",
+      "home_logo": "https://img.cltvap.cc/football/team/cd395fd8e7ba7036a13ac241a0e090a5.png",
+      "away_name": "Al-Orobah FC",
+      "away_logo": "https://img.cltvap.cc/football/team/6b326376b7791573f27a88fe9e9942a7.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Son",
+          "url": "https://gavang33.ag/truc-tiep/hajer-vs-al-orobah-fc-luc-2135-ngay-11-12-2026-ednm9whwn35jryo?anchorId=69fc581d696b57b6f1dae269",
+          "referer": "https://gavang33.ag/truc-tiep/hajer-vs-al-orobah-fc-luc-2135-ngay-11-12-2026-ednm9whwn35jryo?anchorId=69fc581d696b57b6f1dae269"
+        }
+      ]
+    },
+    {
+      "id": "m_53",
+      "league": "Saudi Professional League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "21:50",
+      "home_name": "Al Kholood",
+      "home_logo": "https://img.cltvap.cc/football/team/f68cdd9a1511a39c64d451766c30c3bf.png",
+      "away_name": "Al Hilal",
+      "away_logo": "https://img.cltvap.cc/football/team/07a555616afab7be32e00150eacf4197.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Quỷ",
+          "url": "https://gavang33.ag/truc-tiep/al-kholood-vs-al-hilal-luc-2150-ngay-11-12-2026-23xmvkh65z87qg8?anchorId=6a9fea8c419a47d5e57cb68d",
+          "referer": "https://gavang33.ag/truc-tiep/al-kholood-vs-al-hilal-luc-2150-ngay-11-12-2026-23xmvkh65z87qg8?anchorId=6a9fea8c419a47d5e57cb68d"
+        }
+      ]
+    },
+    {
+      "id": "m_54",
+      "league": "Romanian Liga II",
+      "status": "SẮP ĐÁ",
+      "kickoff": "22:00",
+      "home_name": "CS Dinamo Bucuresti",
+      "home_logo": "https://img.cltvap.cc/football/team/38f47a9528dd7f64ad462f6d9b26170e.png",
+      "away_name": "Cetate Suceava",
+      "away_logo": "https://img.cltvap.cc/football/team/1091660f3dff84fd648efe31391c5524.jpg",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Ngố",
+          "url": "https://gavang33.ag/truc-tiep/cs-dinamo-bucuresti-vs-cetate-suceava-luc-2200-ngay-11-12-2026-8yomo4h1p6plq0j?anchorId=6aa136bffcdef77bf7fcc812",
+          "referer": "https://gavang33.ag/truc-tiep/cs-dinamo-bucuresti-vs-cetate-suceava-luc-2200-ngay-11-12-2026-8yomo4h1p6plq0j?anchorId=6aa136bffcdef77bf7fcc812"
+        }
+      ]
+    },
+    {
+      "id": "m_55",
+      "league": "Jordan Premier League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "23:00",
+      "home_name": "Al Wehdat",
+      "home_logo": "https://img.cltvap.cc/football/team/a7dc98e72319ae976048ee02c18523fb.png",
+      "away_name": "Al-Salt",
+      "away_logo": "https://img.cltvap.cc/football/team/b5fde5f7805d6f5ebc8f84cf92521999.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Péo",
+          "url": "https://gavang33.ag/truc-tiep/al-wehdat-vs-al-salt-luc-2300-ngay-11-12-2026-1l4rjnhn117nm7v?anchorId=6a78aab67e077ab7a1f9af59",
+          "referer": "https://gavang33.ag/truc-tiep/al-wehdat-vs-al-salt-luc-2300-ngay-11-12-2026-1l4rjnhn117nm7v?anchorId=6a78aab67e077ab7a1f9af59"
+        }
+      ]
+    },
+    {
+      "id": "m_56",
+      "league": "Iraq Stars League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "23:30",
+      "home_name": "Al Karma",
+      "home_logo": "https://img.cltvap.cc/football/team/0aacd83d44fdd8d10edd99a4d1202af6.png",
+      "away_name": "Al Talaba",
+      "away_logo": "https://img.cltvap.cc/football/team/af2108b31664d582d4e59c34c9be571b.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Tồ",
+          "url": "https://gavang33.ag/truc-tiep/al-karma-vs-al-talaba-luc-2330-ngay-11-12-2026-965mkyhkjw8pr1g?anchorId=6aa14fd12a33b8ed65eea01c",
+          "referer": "https://gavang33.ag/truc-tiep/al-karma-vs-al-talaba-luc-2330-ngay-11-12-2026-965mkyhkjw8pr1g?anchorId=6aa14fd12a33b8ed65eea01c"
         }
       ]
     }
