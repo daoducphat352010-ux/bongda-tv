@@ -1,45 +1,27 @@
 {
-  "app_title": "Cập nhật lúc 05:47 20/12/2026",
-  "updated_at": "05:47 20/12/2026",
+  "app_title": "Cập nhật lúc 08:42 20/12/2026",
+  "updated_at": "08:42 20/12/2026",
   "matches": [
     {
       "id": "m_1",
-      "league": "Colombian Copa BetPlay DIMAYOR",
-      "status": "LIVE",
-      "kickoff": "06:00",
-      "home_name": "Deportiva Once Caldas",
-      "home_logo": "https://img.cltvap.cc/football/team/b060f70150fe2b52fba8aa026a930c4e.png",
-      "away_name": "America De Cali",
-      "away_logo": "https://img.cltvap.cc/football/team/ed6ae7fa894cb5bdbccfd605d1d6ad04.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Son",
-          "url": "https://live2.zktsva.app/live/306290.m3u8",
-          "referer": "https://gavang33.ag/truc-tiep/deportiva-once-caldas-vs-america-de-cali-luc-0600-ngay-20-12-2026-y0or5jh94zegqwz?anchorId=69fc581d696b57b6f1dae269"
-        }
-      ]
-    },
-    {
-      "id": "m_2",
       "league": "Honduras Primera Division",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "07:00",
-      "home_name": "CD Olimpia",
+      "home_name": "Cd Olimpia Vs",
       "home_logo": "https://img.cltvap.cc/football/team/4519ae1d1e9015ef859c968090bbd9de.png",
-      "away_name": "Marathon",
+      "away_name": "Trực Tiếp",
       "away_logo": "https://img.cltvap.cc/football/team/505365bf79d6e38406333c99613ca975.png",
       "score": "vs",
       "streams": [
         {
           "label": "BLV Gà Siêu Tốc",
-          "url": "https://gavang33.ag/truc-tiep/cd-olimpia-vs-marathon-luc-0700-ngay-20-12-2026-l5ergphk3w5nr8k?anchorId=69fcb2b17f55d5be198f16aa",
+          "url": "https://live2.zktsva.app/live/307240.m3u8",
           "referer": "https://gavang33.ag/truc-tiep/cd-olimpia-vs-marathon-luc-0700-ngay-20-12-2026-l5ergphk3w5nr8k?anchorId=69fcb2b17f55d5be198f16aa"
         }
       ]
     },
     {
-      "id": "m_3",
+      "id": "m_2",
       "league": "Australia W-League",
       "status": "SẮP ĐÁ",
       "kickoff": "09:00",
@@ -57,7 +39,7 @@
       ]
     },
     {
-      "id": "m_4",
+      "id": "m_3",
       "league": "Japanese Women's Empresss Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "09:30",
@@ -75,7 +57,7 @@
       ]
     },
     {
-      "id": "m_5",
+      "id": "m_4",
       "league": "Australia W-League",
       "status": "SẮP ĐÁ",
       "kickoff": "13:00",
@@ -93,7 +75,7 @@
       ]
     },
     {
-      "id": "m_6",
+      "id": "m_5",
       "league": "Japanese Women's Empresss Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "13:00",
@@ -111,7 +93,7 @@
       ]
     },
     {
-      "id": "m_7",
+      "id": "m_6",
       "league": "Australia A-League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:00",
@@ -129,7 +111,7 @@
       ]
     },
     {
-      "id": "m_8",
+      "id": "m_7",
       "league": "Indonesian Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:30",
@@ -147,7 +129,7 @@
       ]
     },
     {
-      "id": "m_9",
+      "id": "m_8",
       "league": "Indonesian Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:30",
@@ -165,7 +147,7 @@
       ]
     },
     {
-      "id": "m_10",
+      "id": "m_9",
       "league": "Malaysian Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:45",
@@ -183,7 +165,7 @@
       ]
     },
     {
-      "id": "m_11",
+      "id": "m_10",
       "league": "Turkish Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "17:30",
@@ -201,7 +183,7 @@
       ]
     },
     {
-      "id": "m_12",
+      "id": "m_11",
       "league": "Vietnam National Champion League",
       "status": "SẮP ĐÁ",
       "kickoff": "18:00",
@@ -219,7 +201,7 @@
       ]
     },
     {
-      "id": "m_13",
+      "id": "m_12",
       "league": "Netherlands Eredivisie",
       "status": "SẮP ĐÁ",
       "kickoff": "18:15",
@@ -237,7 +219,7 @@
       ]
     },
     {
-      "id": "m_14",
+      "id": "m_13",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "18:30",
@@ -255,7 +237,7 @@
       ]
     },
     {
-      "id": "m_15",
+      "id": "m_14",
       "league": "Scottish Premiership",
       "status": "SẮP ĐÁ",
       "kickoff": "19:00",
@@ -273,7 +255,7 @@
       ]
     },
     {
-      "id": "m_16",
+      "id": "m_15",
       "league": "German Bundesliga 2",
       "status": "SẮP ĐÁ",
       "kickoff": "19:30",
@@ -291,7 +273,7 @@
       ]
     },
     {
-      "id": "m_17",
+      "id": "m_16",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -309,7 +291,7 @@
       ]
     },
     {
-      "id": "m_18",
+      "id": "m_17",
       "league": "Netherlands Eredivisie",
       "status": "SẮP ĐÁ",
       "kickoff": "20:30",
@@ -327,7 +309,7 @@
       ]
     },
     {
-      "id": "m_19",
+      "id": "m_18",
       "league": "Coupe de France",
       "status": "SẮP ĐÁ",
       "kickoff": "20:45",
@@ -345,7 +327,7 @@
       ]
     },
     {
-      "id": "m_20",
+      "id": "m_19",
       "league": "Coupe de France",
       "status": "SẮP ĐÁ",
       "kickoff": "20:45",
@@ -363,7 +345,7 @@
       ]
     },
     {
-      "id": "m_21",
+      "id": "m_20",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -381,7 +363,7 @@
       ]
     },
     {
-      "id": "m_22",
+      "id": "m_21",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -399,7 +381,7 @@
       ]
     },
     {
-      "id": "m_23",
+      "id": "m_22",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -417,7 +399,7 @@
       ]
     },
     {
-      "id": "m_24",
+      "id": "m_23",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -435,7 +417,7 @@
       ]
     },
     {
-      "id": "m_25",
+      "id": "m_24",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -453,7 +435,7 @@
       ]
     },
     {
-      "id": "m_26",
+      "id": "m_25",
       "league": "Bundesliga",
       "status": "SẮP ĐÁ",
       "kickoff": "21:30",
@@ -471,7 +453,7 @@
       ]
     },
     {
-      "id": "m_27",
+      "id": "m_26",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "22:15",
@@ -489,7 +471,7 @@
       ]
     },
     {
-      "id": "m_28",
+      "id": "m_27",
       "league": "Turkish Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "23:00",
@@ -507,7 +489,7 @@
       ]
     },
     {
-      "id": "m_29",
+      "id": "m_28",
       "league": "Saudi Arabia Super Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "23:00",
@@ -525,7 +507,7 @@
       ]
     },
     {
-      "id": "m_30",
+      "id": "m_29",
       "league": "Scottish Women's Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "23:10",
@@ -543,7 +525,7 @@
       ]
     },
     {
-      "id": "m_31",
+      "id": "m_30",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "23:30",
@@ -561,7 +543,7 @@
       ]
     },
     {
-      "id": "m_32",
+      "id": "m_31",
       "league": "Bundesliga",
       "status": "SẮP ĐÁ",
       "kickoff": "23:30",
@@ -579,7 +561,7 @@
       ]
     },
     {
-      "id": "m_33",
+      "id": "m_32",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "00:00",
@@ -597,7 +579,7 @@
       ]
     },
     {
-      "id": "m_34",
+      "id": "m_33",
       "league": "Belgian Pro League",
       "status": "SẮP ĐÁ",
       "kickoff": "00:30",
@@ -615,7 +597,7 @@
       ]
     },
     {
-      "id": "m_35",
+      "id": "m_34",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "00:30",
@@ -633,7 +615,7 @@
       ]
     },
     {
-      "id": "m_36",
+      "id": "m_35",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "00:30",
@@ -651,7 +633,7 @@
       ]
     },
     {
-      "id": "m_37",
+      "id": "m_36",
       "league": "Portuguese Primeria Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "01:00",
@@ -669,7 +651,7 @@
       ]
     },
     {
-      "id": "m_38",
+      "id": "m_37",
       "league": "Bundesliga",
       "status": "SẮP ĐÁ",
       "kickoff": "01:30",
@@ -687,7 +669,7 @@
       ]
     },
     {
-      "id": "m_39",
+      "id": "m_38",
       "league": "Netherlands Eredivisie",
       "status": "SẮP ĐÁ",
       "kickoff": "02:00",
@@ -705,7 +687,7 @@
       ]
     },
     {
-      "id": "m_40",
+      "id": "m_39",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "02:45",
@@ -723,7 +705,7 @@
       ]
     },
     {
-      "id": "m_41",
+      "id": "m_40",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "03:00",
@@ -741,9 +723,9 @@
       ]
     },
     {
-      "id": "m_42",
+      "id": "m_41",
       "league": "Guatemala Liga Nacional",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "07:00",
       "home_name": "CSD Municipal",
       "home_logo": "https://img.cltvap.cc/football/team/314911335094cf9787d5791c85fdf676.png",
@@ -759,7 +741,7 @@
       ]
     },
     {
-      "id": "m_43",
+      "id": "m_42",
       "league": "Australia A-League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:00",
@@ -777,7 +759,7 @@
       ]
     },
     {
-      "id": "m_44",
+      "id": "m_43",
       "league": "Indonesian Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:30",
@@ -795,7 +777,7 @@
       ]
     },
     {
-      "id": "m_45",
+      "id": "m_44",
       "league": "Myanmar Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "16:30",
@@ -813,7 +795,7 @@
       ]
     },
     {
-      "id": "m_46",
+      "id": "m_45",
       "league": "Azerbaijan Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "17:30",
@@ -831,7 +813,7 @@
       ]
     },
     {
-      "id": "m_47",
+      "id": "m_46",
       "league": "Vietnam National Champion League",
       "status": "SẮP ĐÁ",
       "kickoff": "18:00",
@@ -849,7 +831,7 @@
       ]
     },
     {
-      "id": "m_48",
+      "id": "m_47",
       "league": "Vietnam National Champion League",
       "status": "SẮP ĐÁ",
       "kickoff": "18:00",
@@ -872,7 +854,7 @@
       ]
     },
     {
-      "id": "m_49",
+      "id": "m_48",
       "league": "Vietnam National Champion League",
       "status": "SẮP ĐÁ",
       "kickoff": "18:00",
@@ -890,7 +872,7 @@
       ]
     },
     {
-      "id": "m_50",
+      "id": "m_49",
       "league": "Saudi Arabia Division 1",
       "status": "SẮP ĐÁ",
       "kickoff": "19:25",
@@ -908,7 +890,7 @@
       ]
     },
     {
-      "id": "m_51",
+      "id": "m_50",
       "league": "Saudi Arabia Division 1",
       "status": "SẮP ĐÁ",
       "kickoff": "19:35",
@@ -926,7 +908,7 @@
       ]
     },
     {
-      "id": "m_52",
+      "id": "m_51",
       "league": "Oman Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "19:45",
@@ -944,7 +926,7 @@
       ]
     },
     {
-      "id": "m_53",
+      "id": "m_52",
       "league": "Oman Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "19:50",
@@ -962,7 +944,7 @@
       ]
     },
     {
-      "id": "m_54",
+      "id": "m_53",
       "league": "Qatari Stars Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -980,7 +962,7 @@
       ]
     },
     {
-      "id": "m_55",
+      "id": "m_54",
       "league": "Turkish First League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -998,7 +980,7 @@
       ]
     },
     {
-      "id": "m_56",
+      "id": "m_55",
       "league": "Azerbaijan Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -1016,7 +998,7 @@
       ]
     },
     {
-      "id": "m_57",
+      "id": "m_56",
       "league": "Indian Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -1034,7 +1016,7 @@
       ]
     },
     {
-      "id": "m_58",
+      "id": "m_57",
       "league": "Saudi Arabia Division 1",
       "status": "SẮP ĐÁ",
       "kickoff": "21:35",
@@ -1052,7 +1034,7 @@
       ]
     },
     {
-      "id": "m_59",
+      "id": "m_58",
       "league": "Saudi Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:45",
@@ -1070,7 +1052,7 @@
       ]
     },
     {
-      "id": "m_60",
+      "id": "m_59",
       "league": "Qatari Stars Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "22:30",
@@ -1088,7 +1070,7 @@
       ]
     },
     {
-      "id": "m_61",
+      "id": "m_60",
       "league": "Qatari Stars Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "22:30",
@@ -1106,7 +1088,7 @@
       ]
     },
     {
-      "id": "m_62",
+      "id": "m_61",
       "league": "Bahrain King's Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "23:00",
@@ -1124,7 +1106,7 @@
       ]
     },
     {
-      "id": "m_63",
+      "id": "m_62",
       "league": "Bahrain King's Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "23:00",
