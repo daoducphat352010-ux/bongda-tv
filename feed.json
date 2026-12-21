@@ -1,21 +1,21 @@
 {
-  "app_title": "Cập nhật lúc 05:08 21/12/2026",
-  "updated_at": "05:08 21/12/2026",
+  "app_title": "Cập nhật lúc 08:29 21/12/2026",
+  "updated_at": "08:29 21/12/2026",
   "matches": [
     {
       "id": "m_1",
       "league": "Guatemala Liga Nacional",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "07:00",
-      "home_name": "CSD Municipal",
+      "home_name": "Csd Municipal",
       "home_logo": "https://img.cltvap.cc/football/team/314911335094cf9787d5791c85fdf676.png",
-      "away_name": "Xelaju MC",
+      "away_name": "Xelaju Mc",
       "away_logo": "https://img.cltvap.cc/football/team/b0ec985cd57cba37048de614c46660e5.png",
       "score": "vs",
       "streams": [
         {
           "label": "BLV Gà Siêu Son",
-          "url": "https://gavang33.ag/truc-tiep/csd-municipal-vs-xelaju-mc-luc-0700-ngay-21-12-2026-dj2ryoh7y14lq1z?anchorId=69fc581d696b57b6f1dae269",
+          "url": "https://live2.zktsva.app/live/306290.m3u8",
           "referer": "https://gavang33.ag/truc-tiep/csd-municipal-vs-xelaju-mc-luc-0700-ngay-21-12-2026-dj2ryoh7y14lq1z?anchorId=69fc581d696b57b6f1dae269"
         }
       ]
@@ -509,7 +509,7 @@
     {
       "id": "m_29",
       "league": "English Premier League",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "03:00",
       "home_name": "Chelsea",
       "home_logo": "https://img.cltvap.cc/football/team/e498984443da45129524c96731153e82.png",
@@ -527,7 +527,7 @@
     {
       "id": "m_30",
       "league": "Spanish La Liga",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "03:00",
       "home_name": "Athletic Club",
       "home_logo": "https://img.cltvap.cc/football/team/42d190d177fc45e18272cffb515a86da.png",
@@ -545,7 +545,7 @@
     {
       "id": "m_31",
       "league": "Portuguese Primeria Liga",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "03:45",
       "home_name": "FC Famalicao",
       "home_logo": "https://img.cltvap.cc/football/team/abd59f62f69ef9f59a8121c3baadd882.png",
