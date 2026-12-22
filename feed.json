@@ -1,6 +1,6 @@
 {
-  "app_title": "Cập nhật lúc 07:04 22/12/2026",
-  "updated_at": "07:04 22/12/2026",
+  "app_title": "Cập nhật lúc 13:56 22/12/2026",
+  "updated_at": "13:56 22/12/2026",
   "matches": [
     {
       "id": "m_1",
@@ -400,6 +400,24 @@
     },
     {
       "id": "m_23",
+      "league": "Oman Professional League",
+      "status": "SẮP ĐÁ",
+      "kickoff": "22:10",
+      "home_name": "Al-Msnaa",
+      "home_logo": "https://img.cltvap.cc/football/team/74a13034134b190dfef193586e921a52.png",
+      "away_name": "Al Seeb SC",
+      "away_logo": "https://img.cltvap.cc/football/team/99436fc30d359790afbd11fe602a5a45.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Péo",
+          "url": "https://gavang33.ag/truc-tiep/al-msnaa-vs-al-seeb-sc-luc-2210-ngay-22-12-2026-x7lm7phxo5xgm2w?anchorId=6a78aab67e077ab7a1f9af59",
+          "referer": "https://gavang33.ag/truc-tiep/al-msnaa-vs-al-seeb-sc-luc-2210-ngay-22-12-2026-x7lm7phxo5xgm2w?anchorId=6a78aab67e077ab7a1f9af59"
+        }
+      ]
+    },
+    {
+      "id": "m_24",
       "league": "Saudi Arabia Division 1",
       "status": "SẮP ĐÁ",
       "kickoff": "22:25",
@@ -413,24 +431,6 @@
           "label": "BLV Gà Siêu Son",
           "url": "https://gavang33.ag/truc-tiep/jeddah-sports-club-vs-al-anwar-club-luc-2225-ngay-22-12-2026-y39mp1h6l2n1moj?anchorId=69fc581d696b57b6f1dae269",
           "referer": "https://gavang33.ag/truc-tiep/jeddah-sports-club-vs-al-anwar-club-luc-2225-ngay-22-12-2026-y39mp1h6l2n1moj?anchorId=69fc581d696b57b6f1dae269"
-        }
-      ]
-    },
-    {
-      "id": "m_24",
-      "league": "Oman Professional League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:30",
-      "home_name": "Al-Msnaa",
-      "home_logo": "https://img.cltvap.cc/football/team/74a13034134b190dfef193586e921a52.png",
-      "away_name": "Al Seeb SC",
-      "away_logo": "https://img.cltvap.cc/football/team/99436fc30d359790afbd11fe602a5a45.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Péo",
-          "url": "https://gavang33.ag/truc-tiep/al-msnaa-vs-al-seeb-sc-luc-2230-ngay-22-12-2026-x7lm7phxo5xgm2w?anchorId=6a78aab67e077ab7a1f9af59",
-          "referer": "https://gavang33.ag/truc-tiep/al-msnaa-vs-al-seeb-sc-luc-2230-ngay-22-12-2026-x7lm7phxo5xgm2w?anchorId=6a78aab67e077ab7a1f9af59"
         }
       ]
     },
