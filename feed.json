@@ -1,11 +1,11 @@
 {
-  "app_title": "Cập nhật lúc 07:55 26/12/2026",
-  "updated_at": "07:55 26/12/2026",
+  "app_title": "Cập nhật lúc 14:00 26/12/2026",
+  "updated_at": "14:00 26/12/2026",
   "matches": [
     {
       "id": "m_1",
       "league": "Chinese Hong Kong Senior Challenge Shield",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "14:00",
       "home_name": "Lee Man",
       "home_logo": "https://img.cltvap.cc/football/team/8488d5d93a28b78eaeae55758ad25fb5.png",
@@ -33,7 +33,7 @@
       "streams": [
         {
           "label": "BLV Gà Siêu Tốc",
-          "url": "https://gavang33.ag/truc-tiep/bali-united-vs-persebaya-surabaya-luc-1530-ngay-26-12-2026-2y8m4zh5ky10ql0?anchorId=69fcb2b17f55d5be198f16aa",
+          "url": "https://live2.zktsva.app/live/289650.m3u8",
           "referer": "https://gavang33.ag/truc-tiep/bali-united-vs-persebaya-surabaya-luc-1530-ngay-26-12-2026-2y8m4zh5ky10ql0?anchorId=69fcb2b17f55d5be198f16aa"
         }
       ]
@@ -599,7 +599,7 @@
     {
       "id": "m_34",
       "league": "Australia W-League",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "12:50",
       "home_name": "Adelaide United Women",
       "home_logo": "https://img.cltvap.cc/football/team/0a79a11cfb91e468fed7174e9a6b58f3.png",
@@ -617,7 +617,7 @@
     {
       "id": "m_35",
       "league": "Australia A-League",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "14:00",
       "home_name": "Melbourne City",
       "home_logo": "https://img.cltvap.cc/football/team/c24f327d053d80fe6584b4c42d5cca13.png",
