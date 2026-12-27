@@ -1,21 +1,21 @@
 {
-  "app_title": "Cập nhật lúc 05:43 27/12/2026",
-  "updated_at": "05:43 27/12/2026",
+  "app_title": "Cập nhật lúc 09:16 27/12/2026",
+  "updated_at": "09:16 27/12/2026",
   "matches": [
     {
       "id": "m_1",
       "league": "Costa Rica Primera Division",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "09:00",
-      "home_name": "CS Cartagines",
+      "home_name": "Cs Cartagines",
       "home_logo": "https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png",
-      "away_name": "LD Alajuelense",
+      "away_name": "Ld",
       "away_logo": "https://img.cltvap.cc/football/team/f65f7ccfb6989fb3af9b9ff1a6f46c25.png",
       "score": "vs",
       "streams": [
         {
           "label": "BLV Gà Siêu Son",
-          "url": "https://gavang33.ag/truc-tiep/cs-cartagines-vs-ld-alajuelense-luc-0900-ngay-27-12-2026-4wyrn4hyeo56q86?anchorId=69fc581d696b57b6f1dae269",
+          "url": "https://live2.zktsva.app/live/306290.m3u8",
           "referer": "https://gavang33.ag/truc-tiep/cs-cartagines-vs-ld-alajuelense-luc-0900-ngay-27-12-2026-4wyrn4hyeo56q86?anchorId=69fc581d696b57b6f1dae269"
         }
       ]
