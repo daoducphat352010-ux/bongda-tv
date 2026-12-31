@@ -1,6 +1,6 @@
 {
-  "app_title": "Cập nhật lúc 07:35 31/12/2026",
-  "updated_at": "07:35 31/12/2026",
+  "app_title": "Cập nhật lúc 14:43 31/12/2026",
+  "updated_at": "14:43 31/12/2026",
   "matches": [
     {
       "id": "m_1",
@@ -14,7 +14,7 @@
       "score": "vs",
       "streams": [
         {
-          "label": "BLV Gà Siêu Đô",
+          "label": "BLV Gà Ô Long",
           "url": "https://gavang33.live/lich-thi-dau",
           "referer": "https://gavang33.live/lich-thi-dau"
         }
@@ -32,7 +32,7 @@
       "score": "vs",
       "streams": [
         {
-          "label": "BLV Gà Siêu Đô",
+          "label": "BLV Gà Ô Long",
           "url": "https://gavang33.live/bang-xep-hang",
           "referer": "https://gavang33.live/bang-xep-hang"
         }
@@ -40,42 +40,6 @@
     },
     {
       "id": "m_3",
-      "league": "Costa Rica Primera Division",
-      "status": "SẮP ĐÁ",
-      "kickoff": "09:00",
-      "home_name": "CS Cartagines",
-      "home_logo": "https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png",
-      "away_name": "Deportivo Saprissa",
-      "away_logo": "https://img.cltvap.cc/football/team/9d9f49c182f05d684f38fbb480eba34b.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Đô",
-          "url": "https://gavang33.live/truc-tiep/cs-cartagines-vs-deportivo-saprissa-luc-0900-ngay-31-12-2026-l7oqdehj4l54r51?anchorId=6b2563086ac31c2faaadbd6e",
-          "referer": "https://gavang33.live/truc-tiep/cs-cartagines-vs-deportivo-saprissa-luc-0900-ngay-31-12-2026-l7oqdehj4l54r51?anchorId=6b2563086ac31c2faaadbd6e"
-        }
-      ]
-    },
-    {
-      "id": "m_4",
-      "league": "Australia W-League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "12:15",
-      "home_name": "Central Coast Mariners Women",
-      "home_logo": "https://img.cltvap.cc/football/team/55233b8d9e0c1a7348ec42d02a2bd219.png",
-      "away_name": "Melbourne City Women",
-      "away_logo": "https://img.cltvap.cc/football/team/6d2cab607ba1b908c2c71225581b06ee.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tốc",
-          "url": "https://gavang33.live/truc-tiep/central-coast-mariners-women-vs-melbourne-city-women-luc-1215-ngay-31-12-2026-dn1m1ghl59zemoe?anchorId=69fcb2b17f55d5be198f16aa",
-          "referer": "https://gavang33.live/truc-tiep/central-coast-mariners-women-vs-melbourne-city-women-luc-1215-ngay-31-12-2026-dn1m1ghl59zemoe?anchorId=69fcb2b17f55d5be198f16aa"
-        }
-      ]
-    },
-    {
-      "id": "m_5",
       "league": "Australia A-League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:00",
@@ -87,13 +51,13 @@
       "streams": [
         {
           "label": "BLV Gà Ô Long",
-          "url": "https://gavang33.live/truc-tiep/central-coast-mariners-vs-melbourne-city-luc-1500-ngay-31-12-2026-l7oqdehgpn8dr51?anchorId=6a31da2f9a2eb0e4aaedf62e",
+          "url": "https://live2.zktsva.app/live/432017.m3u8",
           "referer": "https://gavang33.live/truc-tiep/central-coast-mariners-vs-melbourne-city-luc-1500-ngay-31-12-2026-l7oqdehgpn8dr51?anchorId=6a31da2f9a2eb0e4aaedf62e"
         }
       ]
     },
     {
-      "id": "m_6",
+      "id": "m_4",
       "league": "Portuguese Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "18:00",
@@ -111,7 +75,7 @@
       ]
     },
     {
-      "id": "m_7",
+      "id": "m_5",
       "league": "Iraq Stars League",
       "status": "SẮP ĐÁ",
       "kickoff": "18:15",
@@ -129,7 +93,7 @@
       ]
     },
     {
-      "id": "m_8",
+      "id": "m_6",
       "league": "Iraq Stars League",
       "status": "SẮP ĐÁ",
       "kickoff": "18:15",
@@ -147,7 +111,7 @@
       ]
     },
     {
-      "id": "m_9",
+      "id": "m_7",
       "league": "Jordan Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "19:00",
@@ -165,7 +129,7 @@
       ]
     },
     {
-      "id": "m_10",
+      "id": "m_8",
       "league": "Egyptian Scores Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -183,7 +147,7 @@
       ]
     },
     {
-      "id": "m_11",
+      "id": "m_9",
       "league": "Egyptian Scores Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -201,7 +165,7 @@
       ]
     },
     {
-      "id": "m_12",
+      "id": "m_10",
       "league": "Saudi Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "20:10",
@@ -219,7 +183,7 @@
       ]
     },
     {
-      "id": "m_13",
+      "id": "m_11",
       "league": "Iraq Stars League",
       "status": "SẮP ĐÁ",
       "kickoff": "20:30",
@@ -237,7 +201,7 @@
       ]
     },
     {
-      "id": "m_14",
+      "id": "m_12",
       "league": "Saudi Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:10",
@@ -255,7 +219,7 @@
       ]
     },
     {
-      "id": "m_15",
+      "id": "m_13",
       "league": "Iraq Stars League",
       "status": "SẮP ĐÁ",
       "kickoff": "23:00",
@@ -273,7 +237,7 @@
       ]
     },
     {
-      "id": "m_16",
+      "id": "m_14",
       "league": "Saudi Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "00:00",
@@ -291,7 +255,7 @@
       ]
     },
     {
-      "id": "m_17",
+      "id": "m_15",
       "league": "Australia A-League",
       "status": "SẮP ĐÁ",
       "kickoff": "11:00",
@@ -309,7 +273,7 @@
       ]
     },
     {
-      "id": "m_18",
+      "id": "m_16",
       "league": "Japanese Emperor's Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "11:45",
@@ -327,9 +291,9 @@
       ]
     },
     {
-      "id": "m_19",
+      "id": "m_17",
       "league": "Australia W-League",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "13:00",
       "home_name": "Newcastle Jets Women",
       "home_logo": "https://img.cltvap.cc/football/team/8d5a7e378576b2758496439ce49c7fb6.png",
@@ -345,9 +309,9 @@
       ]
     },
     {
-      "id": "m_20",
+      "id": "m_18",
       "league": "Chinese Hong Kong Premier League",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "14:00",
       "home_name": "North District",
       "home_logo": "https://img.cltvap.cc/football/team/13a16c993e82e2185b2d869cf5aa0973.png",
@@ -363,7 +327,7 @@
       ]
     },
     {
-      "id": "m_21",
+      "id": "m_19",
       "league": "Australia A-League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:00",
@@ -381,7 +345,7 @@
       ]
     },
     {
-      "id": "m_22",
+      "id": "m_20",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "19:30",
@@ -399,7 +363,7 @@
       ]
     },
     {
-      "id": "m_23",
+      "id": "m_21",
       "league": "Saudi Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "19:50",
@@ -417,7 +381,7 @@
       ]
     },
     {
-      "id": "m_24",
+      "id": "m_22",
       "league": "Iraq Stars League",
       "status": "SẮP ĐÁ",
       "kickoff": "20:30",
@@ -435,7 +399,7 @@
       ]
     },
     {
-      "id": "m_25",
+      "id": "m_23",
       "league": "Saudi Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -453,7 +417,7 @@
       ]
     },
     {
-      "id": "m_26",
+      "id": "m_24",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -471,7 +435,7 @@
       ]
     },
     {
-      "id": "m_27",
+      "id": "m_25",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -489,7 +453,7 @@
       ]
     },
     {
-      "id": "m_28",
+      "id": "m_26",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -507,7 +471,7 @@
       ]
     },
     {
-      "id": "m_29",
+      "id": "m_27",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -525,7 +489,7 @@
       ]
     },
     {
-      "id": "m_30",
+      "id": "m_28",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -543,7 +507,7 @@
       ]
     },
     {
-      "id": "m_31",
+      "id": "m_29",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -561,7 +525,7 @@
       ]
     },
     {
-      "id": "m_32",
+      "id": "m_30",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -579,7 +543,7 @@
       ]
     },
     {
-      "id": "m_33",
+      "id": "m_31",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -597,7 +561,7 @@
       ]
     },
     {
-      "id": "m_34",
+      "id": "m_32",
       "league": "Saudi Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "23:30",
@@ -620,7 +584,7 @@
       ]
     },
     {
-      "id": "m_35",
+      "id": "m_33",
       "league": "English Football League Championship",
       "status": "SẮP ĐÁ",
       "kickoff": "00:30",
@@ -638,7 +602,7 @@
       ]
     },
     {
-      "id": "m_36",
+      "id": "m_34",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "03:00",
@@ -656,7 +620,7 @@
       ]
     },
     {
-      "id": "m_37",
+      "id": "m_35",
       "league": "Australia A-League",
       "status": "SẮP ĐÁ",
       "kickoff": "11:00",
@@ -674,9 +638,9 @@
       ]
     },
     {
-      "id": "m_38",
+      "id": "m_36",
       "league": "Australia W-League",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "12:50",
       "home_name": "Sydney FC Women",
       "home_logo": "https://img.cltvap.cc/football/team/64f6d95d32cb430272a5a69e1288b5cc.png",
@@ -692,9 +656,9 @@
       ]
     },
     {
-      "id": "m_39",
+      "id": "m_37",
       "league": "Australia W-League",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "13:00",
       "home_name": "Canberra United Women",
       "home_logo": "https://img.cltvap.cc/football/team/fd8ad42f4f7a3b8cbe094e6d166a0b2c.png",
@@ -710,9 +674,9 @@
       ]
     },
     {
-      "id": "m_40",
+      "id": "m_38",
       "league": "Chinese Hong Kong Premier League",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "14:00",
       "home_name": "Eastern District",
       "home_logo": "https://img.cltvap.cc/football/team/b2cbde39fd9624cdc34557182ba6ea18.png",
@@ -728,9 +692,9 @@
       ]
     },
     {
-      "id": "m_41",
+      "id": "m_39",
       "league": "Australia W-League",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "14:00",
       "home_name": "WS Wanderers Women",
       "home_logo": "https://img.cltvap.cc/football/team/1f0d56832a72a49d8e9e3506658ad67b.png",
@@ -746,7 +710,7 @@
       ]
     },
     {
-      "id": "m_42",
+      "id": "m_40",
       "league": "Australia A-League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:40",
@@ -764,7 +728,7 @@
       ]
     },
     {
-      "id": "m_43",
+      "id": "m_41",
       "league": "Italian Campionato Primavera 1",
       "status": "SẮP ĐÁ",
       "kickoff": "17:00",
@@ -782,7 +746,7 @@
       ]
     },
     {
-      "id": "m_44",
+      "id": "m_42",
       "league": "Italian Campionato Primavera 1",
       "status": "SẮP ĐÁ",
       "kickoff": "17:00",
@@ -800,7 +764,7 @@
       ]
     },
     {
-      "id": "m_45",
+      "id": "m_43",
       "league": "Vietnam National Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "18:00",
@@ -818,7 +782,7 @@
       ]
     },
     {
-      "id": "m_46",
+      "id": "m_44",
       "league": "Vietnam National Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "18:00",
@@ -836,7 +800,7 @@
       ]
     },
     {
-      "id": "m_47",
+      "id": "m_45",
       "league": "Vietnam National Cup",
       "status": "SẮP ĐÁ",
       "kickoff": "18:00",
@@ -854,7 +818,7 @@
       ]
     },
     {
-      "id": "m_48",
+      "id": "m_46",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "18:30",
@@ -872,7 +836,7 @@
       ]
     },
     {
-      "id": "m_49",
+      "id": "m_47",
       "league": "Scottish Premiership",
       "status": "SẮP ĐÁ",
       "kickoff": "19:30",
@@ -890,7 +854,7 @@
       ]
     },
     {
-      "id": "m_50",
+      "id": "m_48",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "19:30",
@@ -913,7 +877,7 @@
       ]
     },
     {
-      "id": "m_51",
+      "id": "m_49",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -931,7 +895,7 @@
       ]
     },
     {
-      "id": "m_52",
+      "id": "m_50",
       "league": "Spanish Segunda Division",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -949,7 +913,7 @@
       ]
     },
     {
-      "id": "m_53",
+      "id": "m_51",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -967,7 +931,7 @@
       ]
     },
     {
-      "id": "m_54",
+      "id": "m_52",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -985,7 +949,7 @@
       ]
     },
     {
-      "id": "m_55",
+      "id": "m_53",
       "league": "Scottish League Two",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -1003,7 +967,7 @@
       ]
     },
     {
-      "id": "m_56",
+      "id": "m_54",
       "league": "Scottish Premiership",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -1021,7 +985,7 @@
       ]
     },
     {
-      "id": "m_57",
+      "id": "m_55",
       "league": "Scottish Premiership",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -1039,7 +1003,7 @@
       ]
     },
     {
-      "id": "m_58",
+      "id": "m_56",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -1057,7 +1021,7 @@
       ]
     },
     {
-      "id": "m_59",
+      "id": "m_57",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -1075,7 +1039,7 @@
       ]
     },
     {
-      "id": "m_60",
+      "id": "m_58",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -1093,7 +1057,7 @@
       ]
     },
     {
-      "id": "m_61",
+      "id": "m_59",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -1111,7 +1075,7 @@
       ]
     },
     {
-      "id": "m_62",
+      "id": "m_60",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -1129,7 +1093,7 @@
       ]
     },
     {
-      "id": "m_63",
+      "id": "m_61",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "22:15",
@@ -1147,7 +1111,7 @@
       ]
     },
     {
-      "id": "m_64",
+      "id": "m_62",
       "league": "Spanish Segunda Division",
       "status": "SẮP ĐÁ",
       "kickoff": "22:15",
@@ -1165,7 +1129,7 @@
       ]
     },
     {
-      "id": "m_65",
+      "id": "m_63",
       "league": "French Ligue 1",
       "status": "SẮP ĐÁ",
       "kickoff": "23:00",
@@ -1183,7 +1147,7 @@
       ]
     },
     {
-      "id": "m_66",
+      "id": "m_64",
       "league": "Italian Serie C",
       "status": "SẮP ĐÁ",
       "kickoff": "23:30",
@@ -1201,7 +1165,7 @@
       ]
     },
     {
-      "id": "m_67",
+      "id": "m_65",
       "league": "Chính Sách Bảo Mật",
       "status": "LIVE",
       "kickoff": "LIVE",
@@ -1219,7 +1183,7 @@
       ]
     },
     {
-      "id": "m_68",
+      "id": "m_66",
       "league": "Điều Khoản Sử Dụng",
       "status": "LIVE",
       "kickoff": "LIVE",
@@ -1237,7 +1201,7 @@
       ]
     },
     {
-      "id": "m_69",
+      "id": "m_67",
       "league": "Miễn Trừ Trách Nhiệm",
       "status": "LIVE",
       "kickoff": "LIVE",
@@ -1255,7 +1219,7 @@
       ]
     },
     {
-      "id": "m_70",
+      "id": "m_68",
       "league": "Bóng Đá Trực Tiếp",
       "status": "LIVE",
       "kickoff": "LIVE",
