@@ -1,6 +1,6 @@
 {
-  "app_title": "Cập nhật lúc 06:58 02/01/2027",
-  "updated_at": "06:58 02/01/2027",
+  "app_title": "Cập nhật lúc 12:25 02/01/2027",
+  "updated_at": "12:25 02/01/2027",
   "matches": [
     {
       "id": "m_1",
@@ -41,7 +41,7 @@
     {
       "id": "m_3",
       "league": "Australia A-League",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "11:00",
       "home_name": "Wellington Phoenix",
       "home_logo": "https://img.cltvap.cc/football/team/bd2e5251a95a8006067d443d020d64e8.png",
@@ -51,7 +51,7 @@
       "streams": [
         {
           "label": "BLV Gà Siêu Kiêu",
-          "url": "https://gavang33.live/truc-tiep/wellington-phoenix-vs-newcastle-jets-luc-1100-ngay-02-01-2027-y39mp1h6l3z3moj?anchorId=6a955bd5c8262fd0d7ecee7a",
+          "url": "https://live2.zktsva.app/live/741294.m3u8",
           "referer": "https://gavang33.live/truc-tiep/wellington-phoenix-vs-newcastle-jets-luc-1100-ngay-02-01-2027-y39mp1h6l3z3moj?anchorId=6a955bd5c8262fd0d7ecee7a"
         }
       ]
@@ -61,7 +61,7 @@
       "league": "Australia W-League",
       "status": "SẮP ĐÁ",
       "kickoff": "12:50",
-      "home_name": "Sydney FC Women",
+      "home_name": "Sydney Fc Women",
       "home_logo": "https://img.cltvap.cc/football/team/64f6d95d32cb430272a5a69e1288b5cc.png",
       "away_name": "Brisbane Roar Women",
       "away_logo": "https://img.cltvap.cc/football/team/acf9aab5d7335ccbbcff0e253ad35da0.png",
@@ -69,7 +69,7 @@
       "streams": [
         {
           "label": "BLV Gà Ô Long",
-          "url": "https://gavang33.live/truc-tiep/sydney-fc-women-vs-brisbane-roar-women-luc-1250-ngay-02-01-2027-l5ergph4zk6er8k?anchorId=6a31da2f9a2eb0e4aaedf62e",
+          "url": "https://live2.zktsva.app/live/432017.m3u8",
           "referer": "https://gavang33.live/truc-tiep/sydney-fc-women-vs-brisbane-roar-women-luc-1250-ngay-02-01-2027-l5ergph4zk6er8k?anchorId=6a31da2f9a2eb0e4aaedf62e"
         }
       ]
@@ -1491,7 +1491,7 @@
     {
       "id": "m_83",
       "league": "Costa Rica Primera Division",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "05:00",
       "home_name": "Deportivo Saprissa",
       "home_logo": "https://img.cltvap.cc/football/team/9d9f49c182f05d684f38fbb480eba34b.png",
