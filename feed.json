@@ -1,6 +1,6 @@
 {
-  "app_title": "Cập nhật lúc 19:33 02/01/2027",
-  "updated_at": "19:33 02/01/2027",
+  "app_title": "Cập nhật lúc 01:52 03/01/2027",
+  "updated_at": "01:52 03/01/2027",
   "matches": [
     {
       "id": "m_1",
@@ -14,7 +14,7 @@
       "score": "vs",
       "streams": [
         {
-          "label": "BLV Gà Siêu Ngố",
+          "label": "BLV Gà Siêu Kiêu",
           "url": "https://gavang33.live/lich-thi-dau",
           "referer": "https://gavang33.live/lich-thi-dau"
         }
@@ -32,7 +32,7 @@
       "score": "vs",
       "streams": [
         {
-          "label": "BLV Gà Siêu Phệ + Gà Siêu Quỷ",
+          "label": "BLV Gà Siêu Ngố",
           "url": "https://gavang33.live/bang-xep-hang",
           "referer": "https://gavang33.live/bang-xep-hang"
         }
@@ -42,427 +42,8 @@
       "id": "m_3",
       "league": "English Premier League",
       "status": "LIVE",
-      "kickoff": "19:30",
-      "home_name": "Brighton Hove Albion",
-      "home_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
-      "away_name": "Manchester",
-      "away_logo": "https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Phệ + Gà Siêu Quỷ",
-          "url": "https://live2.zktsva.app/live/126492.m3u8",
-          "referer": "https://gavang33.live/truc-tiep/brighton-hove-albion-vs-manchester-united-luc-1930-ngay-02-01-2027-6ypq3nhvdo34md7?anchorId=6a2412365aa4c65a86c08fb5"
-        },
-        {
-          "label": "BLV Gà Siêu Quậy",
-          "url": "https://live2.zktsva.app/live/931452.m3u8",
-          "referer": "https://gavang33.live/truc-tiep/brighton-hove-albion-vs-manchester-united-luc-1930-ngay-02-01-2027-6ypq3nhvdo34md7?anchorId=6b2562c7004d8eb3817c0bb8"
-        }
-      ]
-    },
-    {
-      "id": "m_4",
-      "league": "Italian Serie A",
-      "status": "LIVE",
-      "kickoff": "18:30",
-      "home_name": "Cagliari",
-      "home_logo": "https://img.cltvap.cc/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
-      "away_name": "Genoa",
-      "away_logo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tồ",
-          "url": "https://live2.zktsva.app/live/931452.m3u8",
-          "referer": "https://gavang33.live/truc-tiep/cagliari-vs-genoa-luc-1830-ngay-02-01-2027-3glrw7hnewx4qdy?anchorId=6aa14fd12a33b8ed65eea01c"
-        }
-      ]
-    },
-    {
-      "id": "m_5",
-      "league": "Vietnam National Cup",
-      "status": "LIVE",
-      "kickoff": "18:00",
-      "home_name": "Thep Xanh Nam Dinh Fc",
-      "home_logo": "https://img.cltvap.cc/football/team/bc5db4dd418cb566a4475649876b55bb.png",
-      "away_name": "Xuan Thien Phu Tho",
-      "away_logo": "https://img.cltvap.cc/football/team/a3fa1f2bd7dbd79b0c531417b56647d6.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Ngố",
-          "url": "https://live2.zktsva.app/live/301238.m3u8",
-          "referer": "https://gavang33.live/truc-tiep/thep-xanh-nam-dinh-fc-vs-xuan-thien-phu-tho-luc-1800-ngay-02-01-2027-jw2r09h54v96rz8?anchorId=6aa136bffcdef77bf7fcc812"
-        }
-      ]
-    },
-    {
-      "id": "m_6",
-      "league": "Vietnam National Cup",
-      "status": "LIVE",
-      "kickoff": "18:00",
-      "home_name": "Song Lam Nghe An",
-      "home_logo": "https://img.cltvap.cc/football/team/7f95b001711ce3978d498602e1d2c9fd.png",
-      "away_name": "Pvf Cand Fc",
-      "away_logo": "https://img.cltvap.cc/football/team/16b802abec41440eb4996fc68f16125b.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Bệu",
-          "url": "https://live2.zktsva.app/live/289650.m3u8",
-          "referer": "https://gavang33.live/truc-tiep/song-lam-nghe-an-vs-pvf-cand-fc-luc-1800-ngay-02-01-2027-4wyrn4hyzn22q86?anchorId=69fc585e696b57b6f1dae26b"
-        }
-      ]
-    },
-    {
-      "id": "m_7",
-      "league": "Vietnam National Cup",
-      "status": "LIVE",
-      "kickoff": "18:00",
-      "home_name": "Bac Ninh",
-      "home_logo": "https://img.cltvap.cc/football/team/40b7d679de613aedfb80bcaba85fa7e0.png",
-      "away_name": "Van Hien",
-      "away_logo": "https://img.cltvap.cc/football/team/9610ddd41e9e46f5db6a61850e1e0183.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Đô",
-          "url": "https://live2.zktsva.app/live/795819.m3u8",
-          "referer": "https://gavang33.live/truc-tiep/bac-ninh-vs-van-hien-university-luc-1800-ngay-02-01-2027-l7oqdehjyk2or51?anchorId=6b2563086ac31c2faaadbd6e"
-        }
-      ]
-    },
-    {
-      "id": "m_8",
-      "league": "Scottish Premiership",
-      "status": "LIVE",
-      "kickoff": "19:30",
-      "home_name": "Dundee Fc",
-      "home_logo": "https://img.cltvap.cc/football/team/6994da8ab5314d8eb94d068135385902.png",
-      "away_name": "Dundee",
-      "away_logo": "https://img.cltvap.cc/football/team/39a72341d47b12221f9f959e52725d63.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tốc",
-          "url": "https://live2.zktsva.app/live/307240.m3u8",
-          "referer": "https://gavang33.live/truc-tiep/dundee-fc-vs-dundee-united-luc-1930-ngay-02-01-2027-zp5rzghgedo0q82?anchorId=69fcb2b17f55d5be198f16aa"
-        }
-      ]
-    },
-    {
-      "id": "m_9",
-      "league": "Spanish La Liga",
-      "status": "SẮP ĐÁ",
-      "kickoff": "20:00",
-      "home_name": "Rayo Vallecano",
-      "home_logo": "https://img.cltvap.cc/football/team/4ab33f89575c48eca7f3026fcc782b93.png",
-      "away_name": "Atletico",
-      "away_logo": "https://img.cltvap.cc/football/team/10cc5b7340144b8eb8238166e64bd62f.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Péo",
-          "url": "https://live2.zktsva.app/live/307240.m3u8",
-          "referer": "https://gavang33.live/truc-tiep/rayo-vallecano-vs-atletico-madrid-luc-2000-ngay-02-01-2027-k82rekhg41gvrep?anchorId=6a78aab67e077ab7a1f9af59"
-        }
-      ]
-    },
-    {
-      "id": "m_10",
-      "league": "Spanish Segunda Division",
-      "status": "SẮP ĐÁ",
-      "kickoff": "20:00",
-      "home_name": "Eibar",
-      "home_logo": "https://img.cltvap.cc/football/team/230be7f4f23de1cb08877a72cd08f619.png",
-      "away_name": "Real Sociedad B",
-      "away_logo": "https://img.cltvap.cc/football/team/d29164c8a90c597e5333f1bf14f289f2.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Nhí",
-          "url": "https://live2.zktsva.app/live/301263.m3u8",
-          "referer": "https://gavang33.live/truc-tiep/eibar-vs-real-sociedad-b-luc-2000-ngay-02-01-2027-vjxm8ghe63e9r6o?anchorId=6aa14ecd419a47d5e57cb691"
-        }
-      ]
-    },
-    {
-      "id": "m_11",
-      "league": "Italian Serie A",
-      "status": "SẮP ĐÁ",
-      "kickoff": "21:00",
-      "home_name": "Torino",
-      "home_logo": "https://img.cltvap.cc/football/team/a2bb8abc4044455eaebc95b97e4f7192.png",
-      "away_name": "Venezia",
-      "away_logo": "https://img.cltvap.cc/football/team/217846278dae47c8955cf5eaa230e6e8.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tồ",
-          "url": "https://live2.zktsva.app/live/301263.m3u8",
-          "referer": "https://gavang33.live/truc-tiep/torino-vs-venezia-luc-2100-ngay-02-01-2027-2y8m4zh5d3kpql0?anchorId=6aa14fd12a33b8ed65eea01c"
-        }
-      ]
-    },
-    {
-      "id": "m_12",
-      "league": "Italian Serie A",
-      "status": "SẮP ĐÁ",
-      "kickoff": "21:00",
-      "home_name": "Fiorentina",
-      "home_logo": "https://img.cltvap.cc/football/team/523aa15f3fef481788e7f52de04a458d.png",
-      "away_name": "Lazio",
-      "away_logo": "https://img.cltvap.cc/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Bệu",
-          "url": "https://gavang33.live/truc-tiep/fiorentina-vs-lazio-luc-2100-ngay-02-01-2027-zp5rzghgejlkq82?anchorId=69fc585e696b57b6f1dae26b",
-          "referer": "https://gavang33.live/truc-tiep/fiorentina-vs-lazio-luc-2100-ngay-02-01-2027-zp5rzghgejlkq82?anchorId=69fc585e696b57b6f1dae26b"
-        }
-      ]
-    },
-    {
-      "id": "m_13",
-      "league": "Scottish League Two",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:00",
-      "home_name": "Forfar Athletic FC",
-      "home_logo": "https://img.cltvap.cc/football/team/3390267418591eb1526968d1e1181b73.png",
-      "away_name": "Kelty Hearts",
-      "away_logo": "https://img.cltvap.cc/football/team/1bd1f07385b663e5aa281d030af5028a.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Kiêu",
-          "url": "https://gavang33.live/truc-tiep/forfar-athletic-fc-vs-kelty-hearts-luc-2200-ngay-02-01-2027-3glrw7hnegogqdy?anchorId=6a955bd5c8262fd0d7ecee7a",
-          "referer": "https://gavang33.live/truc-tiep/forfar-athletic-fc-vs-kelty-hearts-luc-2200-ngay-02-01-2027-3glrw7hnegogqdy?anchorId=6a955bd5c8262fd0d7ecee7a"
-        }
-      ]
-    },
-    {
-      "id": "m_14",
-      "league": "Scottish Premiership",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:00",
-      "home_name": "Falkirk",
-      "home_logo": "https://img.cltvap.cc/football/team/c4376b3f6ae5bf9e6da7c07bcec8a33d.png",
-      "away_name": "Hibernian F.C.",
-      "away_logo": "https://img.cltvap.cc/football/team/12657f205241bc10dffe368aa05fc734.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Đô",
-          "url": "https://gavang33.live/truc-tiep/falkirk-vs-hibernian-fc-luc-2200-ngay-02-01-2027-1l4rjnh9pdg5m7v?anchorId=6b2563086ac31c2faaadbd6e",
-          "referer": "https://gavang33.live/truc-tiep/falkirk-vs-hibernian-fc-luc-2200-ngay-02-01-2027-1l4rjnh9pdg5m7v?anchorId=6b2563086ac31c2faaadbd6e"
-        }
-      ]
-    },
-    {
-      "id": "m_15",
-      "league": "Scottish Premiership",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:00",
-      "home_name": "Motherwell F.C.",
-      "home_logo": "https://img.cltvap.cc/football/team/5cb7c1dd88e5c3358210c33b61bd6c5f.png",
-      "away_name": "St Johnstone F.C.",
-      "away_logo": "https://img.cltvap.cc/football/team/3103443ceef99c41b14ecbbb31f14261.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tốc",
-          "url": "https://gavang33.live/truc-tiep/motherwell-fc-vs-st-johnstone-fc-luc-2200-ngay-02-01-2027-ednm9whwlpo2ryo?anchorId=69fcb2b17f55d5be198f16aa",
-          "referer": "https://gavang33.live/truc-tiep/motherwell-fc-vs-st-johnstone-fc-luc-2200-ngay-02-01-2027-ednm9whwlpo2ryo?anchorId=69fcb2b17f55d5be198f16aa"
-        }
-      ]
-    },
-    {
-      "id": "m_16",
-      "league": "English Premier League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:00",
-      "home_name": "Arsenal",
-      "home_logo": "https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
-      "away_name": "Ipswich Town",
-      "away_logo": "https://img.cltvap.cc/football/team/08a5f0316b334cf59f2f76e2266e90c3.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Ngố",
-          "url": "https://gavang33.live/truc-tiep/arsenal-vs-ipswich-town-luc-2200-ngay-02-01-2027-l7oqdehgzko4r51?anchorId=6aa136bffcdef77bf7fcc812",
-          "referer": "https://gavang33.live/truc-tiep/arsenal-vs-ipswich-town-luc-2200-ngay-02-01-2027-l7oqdehgzko4r51?anchorId=6aa136bffcdef77bf7fcc812"
-        }
-      ]
-    },
-    {
-      "id": "m_17",
-      "league": "English Premier League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:00",
-      "home_name": "Brentford",
-      "home_logo": "https://img.cltvap.cc/football/team/f8798c222324463e80a40f1179a0e2b0.png",
-      "away_name": "Crystal Palace",
-      "away_logo": "https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Son",
-          "url": "https://gavang33.live/truc-tiep/brentford-vs-crystal-palace-luc-2200-ngay-02-01-2027-2y8m4zh5d96zql0?anchorId=69fc581d696b57b6f1dae269",
-          "referer": "https://gavang33.live/truc-tiep/brentford-vs-crystal-palace-luc-2200-ngay-02-01-2027-2y8m4zh5d96zql0?anchorId=69fc581d696b57b6f1dae269"
-        }
-      ]
-    },
-    {
-      "id": "m_18",
-      "league": "English Premier League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:00",
-      "home_name": "Liverpool",
-      "home_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
-      "away_name": "Coventry City",
-      "away_logo": "https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Phệ + Gà Siêu Quỷ",
-          "url": "https://gavang33.live/truc-tiep/liverpool-vs-coventry-city-luc-2200-ngay-02-01-2027-n54qllhny67nqvy?anchorId=6a2412365aa4c65a86c08fb5",
-          "referer": "https://gavang33.live/truc-tiep/liverpool-vs-coventry-city-luc-2200-ngay-02-01-2027-n54qllhny67nqvy?anchorId=6a2412365aa4c65a86c08fb5"
-        }
-      ]
-    },
-    {
-      "id": "m_19",
-      "league": "English Premier League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:00",
-      "home_name": "Nottingham Forest",
-      "home_logo": "https://img.cltvap.cc/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
-      "away_name": "Fulham",
-      "away_logo": "https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Quậy",
-          "url": "https://gavang33.live/truc-tiep/nottingham-forest-vs-fulham-luc-2200-ngay-02-01-2027-ednm9whwl474ryo?anchorId=6b2562c7004d8eb3817c0bb8",
-          "referer": "https://gavang33.live/truc-tiep/nottingham-forest-vs-fulham-luc-2200-ngay-02-01-2027-ednm9whwl474ryo?anchorId=6b2562c7004d8eb3817c0bb8"
-        }
-      ]
-    },
-    {
-      "id": "m_20",
-      "league": "English Premier League",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:00",
-      "home_name": "Sunderland",
-      "home_logo": "https://img.cltvap.cc/football/team/9b111ad58ebc40b6bbcc47414b204d87.png",
-      "away_name": "Hull City",
-      "away_logo": "https://img.cltvap.cc/football/team/3ea224dc0d114b898a52b6bf2c525d29.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Ô Long",
-          "url": "https://gavang33.live/truc-tiep/sunderland-vs-hull-city-luc-2200-ngay-02-01-2027-y39mp1h68nzlmoj?anchorId=6a31da2f9a2eb0e4aaedf62e",
-          "referer": "https://gavang33.live/truc-tiep/sunderland-vs-hull-city-luc-2200-ngay-02-01-2027-y39mp1h68nzlmoj?anchorId=6a31da2f9a2eb0e4aaedf62e"
-        }
-      ]
-    },
-    {
-      "id": "m_21",
-      "league": "Spanish La Liga",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:15",
-      "home_name": "Levante",
-      "home_logo": "https://img.cltvap.cc/football/team/2728d4cb86a245d6835a6d2fdbbd3baa.png",
-      "away_name": "Valencia CF",
-      "away_logo": "https://img.cltvap.cc/football/team/6beb8cab3280430894cab3befb314724.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Péo",
-          "url": "https://gavang33.live/truc-tiep/levante-vs-valencia-cf-luc-2215-ngay-02-01-2027-ednm9whw4e7jryo?anchorId=6a78aab67e077ab7a1f9af59",
-          "referer": "https://gavang33.live/truc-tiep/levante-vs-valencia-cf-luc-2215-ngay-02-01-2027-ednm9whw4e7jryo?anchorId=6a78aab67e077ab7a1f9af59"
-        }
-      ]
-    },
-    {
-      "id": "m_22",
-      "league": "Spanish Segunda Division",
-      "status": "SẮP ĐÁ",
-      "kickoff": "22:15",
-      "home_name": "Girona FC",
-      "home_logo": "https://img.cltvap.cc/football/team/006ce259b33ef72dd5570cfa8dc39f38.png",
-      "away_name": "Sabadell",
-      "away_logo": "https://img.cltvap.cc/football/team/dbebac8d5d7acc080bfddf620a56e213.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Nhí",
-          "url": "https://gavang33.live/truc-tiep/girona-fc-vs-sabadell-luc-2215-ngay-02-01-2027-y0or5jh8k68oqwz?anchorId=6aa14ecd419a47d5e57cb691",
-          "referer": "https://gavang33.live/truc-tiep/girona-fc-vs-sabadell-luc-2215-ngay-02-01-2027-y0or5jh8k68oqwz?anchorId=6aa14ecd419a47d5e57cb691"
-        }
-      ]
-    },
-    {
-      "id": "m_23",
-      "league": "French Ligue 1",
-      "status": "SẮP ĐÁ",
-      "kickoff": "23:00",
-      "home_name": "Stade Brestois 29",
-      "home_logo": "https://img.cltvap.cc/football/team/e40b3120486c4355aac5561e8f9c0a1e.png",
-      "away_name": "Marseille",
-      "away_logo": "https://img.cltvap.cc/football/team/bf38710e138f43618dac312e088195bd.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Bệu",
-          "url": "https://gavang33.live/truc-tiep/stade-brestois-29-vs-marseille-luc-2300-ngay-02-01-2027-4jwq2ghndxl5m0v?anchorId=69fc585e696b57b6f1dae26b",
-          "referer": "https://gavang33.live/truc-tiep/stade-brestois-29-vs-marseille-luc-2300-ngay-02-01-2027-4jwq2ghndxl5m0v?anchorId=69fc585e696b57b6f1dae26b"
-        }
-      ]
-    },
-    {
-      "id": "m_24",
-      "league": "Italian Serie C",
-      "status": "SẮP ĐÁ",
-      "kickoff": "23:30",
-      "home_name": "Asd Pineto Calcio",
-      "home_logo": "https://img.cltvap.cc/football/team/d9fbb8df4dd75958cef38083017f2b9a.png",
-      "away_name": "Latina Calcio 1932",
-      "away_logo": "https://img.cltvap.cc/football/team/557cc40f7093313ce0e5463ffa79627d.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Tồ",
-          "url": "https://gavang33.live/truc-tiep/asd-pineto-calcio-vs-latina-calcio-1932-luc-2330-ngay-02-01-2027-n54qllhnoennqvy?anchorId=6aa14fd12a33b8ed65eea01c",
-          "referer": "https://gavang33.live/truc-tiep/asd-pineto-calcio-vs-latina-calcio-1932-luc-2330-ngay-02-01-2027-n54qllhnoennqvy?anchorId=6aa14fd12a33b8ed65eea01c"
-        }
-      ]
-    },
-    {
-      "id": "m_25",
-      "league": "Italian Serie A",
-      "status": "SẮP ĐÁ",
-      "kickoff": "00:00",
-      "home_name": "AS Roma",
-      "home_logo": "https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png",
-      "away_name": "Frosinone",
-      "away_logo": "https://img.cltvap.cc/football/team/6056c4b18e804ef0aec7331ef83c80e6.png",
-      "score": "vs",
-      "streams": [
-        {
-          "label": "BLV Gà Siêu Kiêu",
-          "url": "https://gavang33.live/truc-tiep/as-roma-vs-frosinone-luc-0000-ngay-03-01-2027-y0or5jh8dl7vqwz?anchorId=6a955bd5c8262fd0d7ecee7a",
-          "referer": "https://gavang33.live/truc-tiep/as-roma-vs-frosinone-luc-0000-ngay-03-01-2027-y0or5jh8dl7vqwz?anchorId=6a955bd5c8262fd0d7ecee7a"
-        }
-      ]
-    },
-    {
-      "id": "m_26",
-      "league": "English Premier League",
-      "status": "SẮP ĐÁ",
       "kickoff": "00:30",
-      "home_name": "Bournemouth AFC",
+      "home_name": "Bournemouth Afc",
       "home_logo": "https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png",
       "away_name": "Aston Villa",
       "away_logo": "https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png",
@@ -470,49 +51,67 @@
       "streams": [
         {
           "label": "BLV Gà Siêu Ngố",
-          "url": "https://gavang33.live/truc-tiep/bournemouth-afc-vs-aston-villa-luc-0030-ngay-03-01-2027-dj2ryohl301gq1z?anchorId=6aa136bffcdef77bf7fcc812",
+          "url": "https://live2.zktsva.app/live/301238.m3u8",
           "referer": "https://gavang33.live/truc-tiep/bournemouth-afc-vs-aston-villa-luc-0030-ngay-03-01-2027-dj2ryohl301gq1z?anchorId=6aa136bffcdef77bf7fcc812"
         }
       ]
     },
     {
-      "id": "m_27",
+      "id": "m_4",
+      "league": "Italian Serie A",
+      "status": "LIVE",
+      "kickoff": "00:00",
+      "home_name": "As Roma Vs",
+      "home_logo": "https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png",
+      "away_name": "Trực Tiếp",
+      "away_logo": "https://img.cltvap.cc/football/team/6056c4b18e804ef0aec7331ef83c80e6.png",
+      "score": "vs",
+      "streams": [
+        {
+          "label": "BLV Gà Siêu Kiêu",
+          "url": "https://live2.zktsva.app/live/741294.m3u8",
+          "referer": "https://gavang33.live/truc-tiep/as-roma-vs-frosinone-luc-0000-ngay-03-01-2027-y0or5jh8dl7vqwz?anchorId=6a955bd5c8262fd0d7ecee7a"
+        }
+      ]
+    },
+    {
+      "id": "m_5",
       "league": "Spanish La Liga",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "00:30",
       "home_name": "Real Sociedad",
       "home_logo": "https://img.cltvap.cc/football/team/7a53e6d23881468e94c000bc6db40c3a.png",
-      "away_name": "CA Osasuna",
+      "away_name": "Ca",
       "away_logo": "https://img.cltvap.cc/football/team/08bced4593f94f6fa92bb6fb509e1f1f.png",
       "score": "vs",
       "streams": [
         {
           "label": "BLV Gà Siêu Quậy",
-          "url": "https://gavang33.live/truc-tiep/real-sociedad-vs-ca-osasuna-luc-0030-ngay-03-01-2027-dn1m1ghlz1lnmoe?anchorId=6b2562c7004d8eb3817c0bb8",
+          "url": "https://live2.zktsva.app/live/741294.m3u8",
           "referer": "https://gavang33.live/truc-tiep/real-sociedad-vs-ca-osasuna-luc-0030-ngay-03-01-2027-dn1m1ghlz1lnmoe?anchorId=6b2562c7004d8eb3817c0bb8"
         }
       ]
     },
     {
-      "id": "m_28",
+      "id": "m_6",
       "league": "Spanish Segunda Division",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "00:30",
-      "home_name": "Real Valladolid CF",
+      "home_name": "Real Valladolid Cf",
       "home_logo": "https://img.cltvap.cc/football/team/fdf63461c00668597319a4f0db14dcee.png",
-      "away_name": "Burgos CF",
+      "away_name": "Burgos Cf",
       "away_logo": "https://img.cltvap.cc/football/team/1e888ca542d892600d3b2818d1c40e22.png",
       "score": "vs",
       "streams": [
         {
           "label": "BLV Gà Siêu Péo",
-          "url": "https://gavang33.live/truc-tiep/real-valladolid-cf-vs-burgos-cf-luc-0030-ngay-03-01-2027-ednm9whw4xwpryo?anchorId=6a78aab67e077ab7a1f9af59",
+          "url": "https://live2.zktsva.app/live/303098.m3u8",
           "referer": "https://gavang33.live/truc-tiep/real-valladolid-cf-vs-burgos-cf-luc-0030-ngay-03-01-2027-ednm9whw4xwpryo?anchorId=6a78aab67e077ab7a1f9af59"
         }
       ]
     },
     {
-      "id": "m_29",
+      "id": "m_7",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "02:45",
@@ -530,7 +129,7 @@
       ]
     },
     {
-      "id": "m_30",
+      "id": "m_8",
       "league": "French Ligue 1",
       "status": "SẮP ĐÁ",
       "kickoff": "03:00",
@@ -548,7 +147,7 @@
       ]
     },
     {
-      "id": "m_31",
+      "id": "m_9",
       "league": "French Ligue 1",
       "status": "SẮP ĐÁ",
       "kickoff": "03:00",
@@ -566,7 +165,7 @@
       ]
     },
     {
-      "id": "m_32",
+      "id": "m_10",
       "league": "French Ligue 1",
       "status": "SẮP ĐÁ",
       "kickoff": "03:00",
@@ -584,7 +183,7 @@
       ]
     },
     {
-      "id": "m_33",
+      "id": "m_11",
       "league": "French Ligue 1",
       "status": "SẮP ĐÁ",
       "kickoff": "03:00",
@@ -602,7 +201,7 @@
       ]
     },
     {
-      "id": "m_34",
+      "id": "m_12",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "03:00",
@@ -620,7 +219,7 @@
       ]
     },
     {
-      "id": "m_35",
+      "id": "m_13",
       "league": "Portuguese Primeria Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "03:30",
@@ -638,7 +237,7 @@
       ]
     },
     {
-      "id": "m_36",
+      "id": "m_14",
       "league": "Australia A-League",
       "status": "SẮP ĐÁ",
       "kickoff": "13:00",
@@ -656,7 +255,7 @@
       ]
     },
     {
-      "id": "m_37",
+      "id": "m_15",
       "league": "Chinese Hong Kong Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "15:30",
@@ -674,7 +273,7 @@
       ]
     },
     {
-      "id": "m_38",
+      "id": "m_16",
       "league": "Myanmar Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "16:00",
@@ -692,7 +291,7 @@
       ]
     },
     {
-      "id": "m_39",
+      "id": "m_17",
       "league": "Myanmar Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "16:30",
@@ -703,16 +302,16 @@
       "score": "vs",
       "streams": [
         {
-          "label": "BLV Gà Siêu Tồ",
-          "url": "https://gavang33.live/truc-tiep/myawady-vs-thitsar-arman-fc-luc-1630-ngay-03-01-2027-6ypq3nhkz112md7?anchorId=6aa14fd12a33b8ed65eea01c",
-          "referer": "https://gavang33.live/truc-tiep/myawady-vs-thitsar-arman-fc-luc-1630-ngay-03-01-2027-6ypq3nhkz112md7?anchorId=6aa14fd12a33b8ed65eea01c"
+          "label": "BLV Gà Siêu Kiêu",
+          "url": "https://gavang33.live/truc-tiep/myawady-vs-thitsar-arman-fc-luc-1630-ngay-03-01-2027-6ypq3nhkz112md7?anchorId=6a955bd5c8262fd0d7ecee7a",
+          "referer": "https://gavang33.live/truc-tiep/myawady-vs-thitsar-arman-fc-luc-1630-ngay-03-01-2027-6ypq3nhkz112md7?anchorId=6a955bd5c8262fd0d7ecee7a"
         }
       ]
     },
     {
-      "id": "m_40",
+      "id": "m_18",
       "league": "Vietnam National Cup",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "18:00",
       "home_name": "SHB Da Nang",
       "home_logo": "https://img.cltvap.cc/football/team/9eec5ce9b0aa3a7010cf0de17509948a.png",
@@ -728,9 +327,9 @@
       ]
     },
     {
-      "id": "m_41",
+      "id": "m_19",
       "league": "Vietnam National Cup",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "18:00",
       "home_name": "Ninh Binh FC",
       "home_logo": "https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png",
@@ -746,9 +345,9 @@
       ]
     },
     {
-      "id": "m_42",
+      "id": "m_20",
       "league": "Italian Serie A",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "18:30",
       "home_name": "Inter Milan",
       "home_logo": "https://img.cltvap.cc/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png",
@@ -764,9 +363,9 @@
       ]
     },
     {
-      "id": "m_43",
+      "id": "m_21",
       "league": "Scottish Premiership",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "19:00",
       "home_name": "Rangers F.C.",
       "home_logo": "https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png",
@@ -782,9 +381,9 @@
       ]
     },
     {
-      "id": "m_44",
+      "id": "m_22",
       "league": "Thai League 1",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "19:00",
       "home_name": "BG Pathum United",
       "home_logo": "https://img.cltvap.cc/football/team/12fe4d3ee5c01134d48584015c4646f3.png",
@@ -800,9 +399,9 @@
       ]
     },
     {
-      "id": "m_45",
+      "id": "m_23",
       "league": "Malaysian Super League",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "19:15",
       "home_name": "DPMM FC",
       "home_logo": "https://img.cltvap.cc/football/team/25dae24c4bfc4a6fdd53d090a39821dd.png",
@@ -818,9 +417,9 @@
       ]
     },
     {
-      "id": "m_46",
+      "id": "m_24",
       "league": "Vietnam National Cup",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "19:15",
       "home_name": "Cong An Ho Chi Minh City",
       "home_logo": "https://img.cltvap.cc/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png",
@@ -836,9 +435,9 @@
       ]
     },
     {
-      "id": "m_47",
+      "id": "m_25",
       "league": "Vietnam National Cup",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "19:15",
       "home_name": "The Cong-Viettel",
       "home_logo": "https://img.cltvap.cc/football/team/840e2d7165cf2a34ec6c65a1fd9b58a9.png",
@@ -854,7 +453,7 @@
       ]
     },
     {
-      "id": "m_48",
+      "id": "m_26",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -872,7 +471,7 @@
       ]
     },
     {
-      "id": "m_49",
+      "id": "m_27",
       "league": "Spanish Segunda Division",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -890,7 +489,7 @@
       ]
     },
     {
-      "id": "m_50",
+      "id": "m_28",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -908,7 +507,7 @@
       ]
     },
     {
-      "id": "m_51",
+      "id": "m_29",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -926,7 +525,7 @@
       ]
     },
     {
-      "id": "m_52",
+      "id": "m_30",
       "league": "French Ligue 1",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -944,7 +543,7 @@
       ]
     },
     {
-      "id": "m_53",
+      "id": "m_31",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "21:00",
@@ -962,7 +561,7 @@
       ]
     },
     {
-      "id": "m_54",
+      "id": "m_32",
       "league": "Scottish Premiership",
       "status": "SẮP ĐÁ",
       "kickoff": "21:30",
@@ -980,7 +579,7 @@
       ]
     },
     {
-      "id": "m_55",
+      "id": "m_33",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "22:15",
@@ -998,7 +597,7 @@
       ]
     },
     {
-      "id": "m_56",
+      "id": "m_34",
       "league": "Spanish Segunda Division",
       "status": "SẮP ĐÁ",
       "kickoff": "22:15",
@@ -1016,7 +615,7 @@
       ]
     },
     {
-      "id": "m_57",
+      "id": "m_35",
       "league": "Portuguese Primeria Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "22:30",
@@ -1034,7 +633,7 @@
       ]
     },
     {
-      "id": "m_58",
+      "id": "m_36",
       "league": "French Ligue 1",
       "status": "SẮP ĐÁ",
       "kickoff": "23:15",
@@ -1052,7 +651,7 @@
       ]
     },
     {
-      "id": "m_59",
+      "id": "m_37",
       "league": "French Ligue 1",
       "status": "SẮP ĐÁ",
       "kickoff": "23:15",
@@ -1070,7 +669,7 @@
       ]
     },
     {
-      "id": "m_60",
+      "id": "m_38",
       "league": "English Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "23:30",
@@ -1093,9 +692,9 @@
       ]
     },
     {
-      "id": "m_61",
+      "id": "m_39",
       "league": "Italian Serie A",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "00:00",
       "home_name": "Parma",
       "home_logo": "https://img.cltvap.cc/football/team/4bcaf303d62c48df9e94380c0d8981a2.png",
@@ -1111,9 +710,9 @@
       ]
     },
     {
-      "id": "m_62",
+      "id": "m_40",
       "league": "Spanish La Liga",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "00:30",
       "home_name": "Malaga",
       "home_logo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
@@ -1129,9 +728,9 @@
       ]
     },
     {
-      "id": "m_63",
+      "id": "m_41",
       "league": "Spanish La Liga",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "00:30",
       "home_name": "Racing Santander",
       "home_logo": "https://img.cltvap.cc/football/team/0747bed6010b493bbb243d7aaeb7e4a0.png",
@@ -1147,9 +746,9 @@
       ]
     },
     {
-      "id": "m_64",
+      "id": "m_42",
       "league": "Spanish Segunda Division",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "00:30",
       "home_name": "UD Las Palmas",
       "home_logo": "https://img.cltvap.cc/football/team/eff9bb17ae54a84068dfc3b9f1f628cb.png",
@@ -1165,9 +764,9 @@
       ]
     },
     {
-      "id": "m_65",
+      "id": "m_43",
       "league": "Spanish Segunda Division",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "00:30",
       "home_name": "Real Oviedo",
       "home_logo": "https://img.cltvap.cc/football/team/21551996567bcd206ee574043d509a84.png",
@@ -1183,9 +782,9 @@
       ]
     },
     {
-      "id": "m_66",
+      "id": "m_44",
       "league": "Portuguese Cup",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "01:00",
       "home_name": "Gil Vicente",
       "home_logo": "https://img.cltvap.cc/football/team/6a2005d20c872db3173d2bf995768055.png",
@@ -1201,9 +800,9 @@
       ]
     },
     {
-      "id": "m_67",
+      "id": "m_45",
       "league": "Algerian Ligue Professionnelle 1",
-      "status": "SẮP ĐÁ",
+      "status": "LIVE",
       "kickoff": "02:00",
       "home_name": "MC Alger",
       "home_logo": "https://img.cltvap.cc/football/team/eb20b43a3e12a15bb8e10d8deb15fd0d.png",
@@ -1219,7 +818,7 @@
       ]
     },
     {
-      "id": "m_68",
+      "id": "m_46",
       "league": "Italian Serie A",
       "status": "SẮP ĐÁ",
       "kickoff": "02:45",
@@ -1237,7 +836,7 @@
       ]
     },
     {
-      "id": "m_69",
+      "id": "m_47",
       "league": "French Ligue 1",
       "status": "SẮP ĐÁ",
       "kickoff": "02:45",
@@ -1255,7 +854,7 @@
       ]
     },
     {
-      "id": "m_70",
+      "id": "m_48",
       "league": "Spanish La Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "03:00",
@@ -1273,7 +872,7 @@
       ]
     },
     {
-      "id": "m_71",
+      "id": "m_49",
       "league": "Spanish Segunda Division",
       "status": "SẮP ĐÁ",
       "kickoff": "03:00",
@@ -1291,7 +890,7 @@
       ]
     },
     {
-      "id": "m_72",
+      "id": "m_50",
       "league": "Portuguese Primeria Liga",
       "status": "SẮP ĐÁ",
       "kickoff": "03:30",
@@ -1309,7 +908,7 @@
       ]
     },
     {
-      "id": "m_73",
+      "id": "m_51",
       "league": "Costa Rica Primera Division",
       "status": "SẮP ĐÁ",
       "kickoff": "05:00",
@@ -1327,7 +926,7 @@
       ]
     },
     {
-      "id": "m_74",
+      "id": "m_52",
       "league": "Myanmar Professional League",
       "status": "SẮP ĐÁ",
       "kickoff": "16:30",
@@ -1345,9 +944,9 @@
       ]
     },
     {
-      "id": "m_75",
+      "id": "m_53",
       "league": "Saudi Arabia Division 1",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "19:25",
       "home_name": "Al-Raed SFC",
       "home_logo": "https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png",
@@ -1363,9 +962,9 @@
       ]
     },
     {
-      "id": "m_76",
+      "id": "m_54",
       "league": "Saudi Arabia Division 1",
-      "status": "LIVE",
+      "status": "SẮP ĐÁ",
       "kickoff": "19:35",
       "home_name": "Al-Jandal",
       "home_logo": "https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png",
@@ -1381,7 +980,7 @@
       ]
     },
     {
-      "id": "m_77",
+      "id": "m_55",
       "league": "Saudi Arabia Division 1",
       "status": "SẮP ĐÁ",
       "kickoff": "19:50",
@@ -1399,7 +998,7 @@
       ]
     },
     {
-      "id": "m_78",
+      "id": "m_56",
       "league": "Malaysian Super League",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -1417,7 +1016,7 @@
       ]
     },
     {
-      "id": "m_79",
+      "id": "m_57",
       "league": "Indian League Division 1",
       "status": "SẮP ĐÁ",
       "kickoff": "20:00",
@@ -1435,7 +1034,7 @@
       ]
     },
     {
-      "id": "m_80",
+      "id": "m_58",
       "league": "Egyptian Premier League",
       "status": "SẮP ĐÁ",
       "kickoff": "22:00",
@@ -1453,7 +1052,7 @@
       ]
     },
     {
-      "id": "m_81",
+      "id": "m_59",
       "league": "Algerian Ligue Professionnelle 1",
       "status": "SẮP ĐÁ",
       "kickoff": "23:45",
@@ -1471,7 +1070,7 @@
       ]
     },
     {
-      "id": "m_82",
+      "id": "m_60",
       "league": "Chính Sách Bảo Mật",
       "status": "LIVE",
       "kickoff": "LIVE",
@@ -1489,7 +1088,7 @@
       ]
     },
     {
-      "id": "m_83",
+      "id": "m_61",
       "league": "Điều Khoản Sử Dụng",
       "status": "LIVE",
       "kickoff": "LIVE",
@@ -1507,7 +1106,7 @@
       ]
     },
     {
-      "id": "m_84",
+      "id": "m_62",
       "league": "Miễn Trừ Trách Nhiệm",
       "status": "LIVE",
       "kickoff": "LIVE",
@@ -1525,7 +1124,7 @@
       ]
     },
     {
-      "id": "m_85",
+      "id": "m_63",
       "league": "Bóng Đá Trực Tiếp",
       "status": "LIVE",
       "kickoff": "LIVE",
